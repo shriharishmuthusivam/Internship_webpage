@@ -1,0 +1,37 @@
+rules_version = '2';
+
+// Contact form rules for the portfolio.
+// - Anonymous visitors may CREATE a single validated message.
+// - No one (except the Firebase console / Admin SDK) can read, update or delete.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /contactMessages/{docId} {
+      allow create: if request.resource.data.keys().hasOnly(
+                        ['name', 'email', 'subject', 'message', 'createdAt', 'userAgent']
+                    )
+                    && request.resource.data.name is string
+                    && request.resource.data.name.size() >= 2
+                    && request.resource.data.name.size() <= 100
+                    && request.resource.data.email is string
+                    && request.resource.data.email.size() <= 200
+                    && request.resource.data.email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$')
+                    && request.resource.data.subject is string
+                    && request.resource.data.subject.size() >= 1
+                    && request.resource.data.subject.size() <= 150
+                    && request.resource.data.message is string
+                    && request.resource.data.message.size() >= 10
+                    && request.resource.data.message.size() <= 5000
+                    && request.resource.data.createdAt == request.time
+                    && (
+                         !('userAgent' in request.resource.data)
+                         || (
+                              request.resource.data.userAgent is string
+                              && request.resource.data.userAgent.size() <= 500
+                            )
+                       );
+
+      allow read, update, delete: if false;
+    }
+  }
+}

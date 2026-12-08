@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>404 — Page Not Found | Shri Harish V M</title>
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='%2338bdf8' font-family='Arial' font-weight='bold'>H</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-1: #0f172a;
+            --bg-2: #1e293b;
+            --accent: #38bdf8;
+            --accent-2: #8b5cf6;
+            --text-muted: #94a3b8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            text-align: center;
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(-45deg, var(--bg-1), var(--bg-2), #111827, var(--bg-1));
+            background-size: 400% 400%;
+            animation: bg 15s ease infinite;
+        }
+
+        @keyframes bg {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .wrap {
+            position: relative;
+            max-width: 560px;
+            width: 100%;
+        }
+
+        .wrap::before {
+            content: "";
+            position: absolute;
+            inset: -120px;
+            background: radial-gradient(circle at 50% 40%, rgba(56, 189, 248, 0.18), transparent 60%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .card {
+            position: relative;
+            z-index: 1;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(12px);
+            border-radius: 24px;
+            padding: 48px 32px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+        }
+
+        .code {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 96px;
+            font-weight: 700;
+            line-height: 1;
+            background: linear-gradient(to right, var(--accent), var(--accent-2));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 26px;
+            letter-spacing: 1px;
+            margin: 18px 0 12px;
+        }
+
+        p {
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-size: 16px;
+            margin-bottom: 28px;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 700;
+            padding: 12px 28px;
+            border-radius: 30px;
+            transition: transform 0.3s, box-shadow 0.3s, background-position 0.4s;
+        }
+
+        .btn-primary {
+            color: #fff;
+            background: linear-gradient(to right, #3b82f6, #8b5cf6);
+            background-size: 200% auto;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            background-position: right center;
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+        }
+
+        .btn-ghost {
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .btn-ghost:hover {
+            transform: scale(1.05);
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 480px) {
+            .code { font-size: 72px; }
+            .card { padding: 36px 22px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            body { animation: none; }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="wrap">
+        <div class="card">
+            <div class="code">404</div>
+            <h1>Page Not Found</h1>
+            <p>The page you're looking for doesn't exist or may have moved. Let's get you back on track.</p>
+            <div class="actions">
+                <a class="btn btn-primary" href="/">Back to Home</a>
+                <a class="btn btn-ghost" href="/#contact">Contact Me</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

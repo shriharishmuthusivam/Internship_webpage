@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="gmcWKWdK4eh6vxCFYTbtHgQjUWRXFwR9kZN4wRp1Qd0" />
+    <meta name="description" content="Portfolio of Shri Harish V M, M.Sc Artificial Intelligence student at St. Joseph College of Arts and Science — AI, web development and software projects built with Python, Flask, React and Node.js.">
+    <meta name="keywords" content="Shri Harish V M, AI student portfolio, M.Sc Artificial Intelligence, web developer, Python, Flask, React, Node.js, machine learning, portfolio">
+    <meta name="author" content="Shri Harish V M">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='%2338bdf8' font-family='Arial' font-weight='bold'>H</text></svg>">
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+
+    <link rel="canonical" href="https://shriharish.web.app/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Shri Harish V M - M.Sc AI Student">
+    <meta property="og:title" content="Shri Harish V M - M.Sc AI Student & Web Developer">
+    <meta property="og:description" content="Portfolio of Shri Harish V M, M.Sc Artificial Intelligence student at St. Joseph College of Arts and Science — AI, web development and software projects built with Python, Flask, React and Node.js.">
+    <meta property="og:url" content="https://shriharish.web.app/">
+    <meta property="og:image" content="https://shriharish.web.app/assets/images/og-image.jpg">
+    <meta property="og:image:width" content="1730">
+    <meta property="og:image:height" content="909">
+    <meta property="og:image:alt" content="Shri Harish V M - M.Sc AI Student & Web Developer">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shri Harish V M - M.Sc AI Student & Web Developer">
+    <meta name="twitter:description" content="Portfolio of Shri Harish V M, M.Sc Artificial Intelligence student at St. Joseph College of Arts and Science — AI, web development and software projects built with Python, Flask, React and Node.js.">
+    <meta name="twitter:image" content="https://shriharish.web.app/assets/images/og-image.jpg">
+    <meta name="twitter:image:alt" content="Shri Harish V M - M.Sc AI Student & Web Developer">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "name": "Shri Harish V M",
+                "url": "https://shriharish.web.app/",
+                "image": "https://shriharish.web.app/assets/images/myphoto.jpg",
+                "jobTitle": "M.Sc Artificial Intelligence Student",
+                "alumniOf": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "St. Joseph College of Arts and Science"
+                },
+                "email": "mailto:shriharishmuthusivam@gmail.com",
+                "telephone": "+919443229919",
+                "sameAs": [
+                    "https://github.com/shriharishmuthusivam",
+                    "https://www.linkedin.com/in/shri-harish/"
+                ],
+                "knowsAbout": [
+                    "Artificial Intelligence",
+                    "Machine Learning",
+                    "Web Development",
+                    "Python",
+                    "Flask",
+                    "React",
+                    "REST APIs"
+                ]
+            },
+            {
+                "@type": "WebSite",
+                "name": "Shri Harish V M - Portfolio",
+                "url": "https://shriharish.web.app/",
+                "inLanguage": "en"
+            }
+        ]
+    }
+    </script>
+
+    <title>Shri Harish V M — M.Sc AI Student & Web Developer Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Site styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div id="particles-js" aria-hidden="true"></div>
+    <div class="blob blob1" aria-hidden="true"></div>
+    <div class="blob blob2" aria-hidden="true"></div>
+    <div class="blob blob3" aria-hidden="true"></div>
+    <canvas id="matrix" aria-hidden="true"></canvas>
+
+    <div class="social-sidebar">
+        <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <i class="bi bi-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <i class="bi bi-linkedin" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email">
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+        </a>
+    </div>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Harish</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <button id="theme-toggle" class="btn btn-outline-light rounded-pill" type="button" aria-pressed="false" aria-label="Switch to light mode">
+                <span class="theme-icon" aria-hidden="true">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+        <div class="container">
+            <img src="assets/images/myphoto.jpg" alt="Portrait of Shri Harish V M" width="220" height="220" fetchpriority="high" decoding="async">
+
+            <span class="availability-badge"><i class="bi bi-circle-fill" aria-hidden="true"></i> Available for Internships</span>
+
+            <h1>Hello, I'm Shri Harish</h1>
+
+            <p>I am a <span class="typing"></span></p>
+
+            <div class="mt-4">
+                <a href="#projects" class="btn btn-custom">View Projects</a>
+                <a href="assets/documents/resume.pdf" class="btn btn-outline-light rounded-pill px-4" download>Download Resume</a>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+            <i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-tagline">Get to know who I am and what I do</p>
+
+            <div class="row align-items-center">
+                <div class="col-md-5 mb-4">
+                    <img src="assets/images/myphoto.jpg" class="img-fluid about-img" alt="Portrait of Shri Harish V M" width="440" height="440" loading="lazy" decoding="async">
+
+                    <div class="about-social">
+                        <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                            <i class="bi bi-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                            <i class="bi bi-linkedin" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://wa.me/919443229919" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                        </a>
+                        <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email">
+                            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-7 about-content">
+                    <div class="card p-5">
+                        <p class="fs-5">
+                            I am Shri Harish V M, an M.Sc Artificial Intelligence student pursuing my postgraduation (2025-2027) at St. Joseph College of Arts and Science. I am currently growing as a Web Development Intern at HODO Labs, passionate about Artificial Intelligence, Machine Learning, Web Development and Software Technologies.
+                        </p>
+                        <p class="fs-5">
+                            I enjoy building AI projects, modern websites and learning new technologies to improve my technical skills. I work with Python, Flask, React, Node.js and REST APIs to create end-to-end web applications and AI tools.
+                        </p>
+                        <p class="fs-5">
+                            My goal is to build a strong career in AI and software development.
+                        </p>
+
+                        <h3 class="about-sub mt-4">Interests</h3>
+                        <div class="mt-2">
+                            <span class="skill-chip"><i class="bi bi-code-slash" aria-hidden="true"></i>Web Development</span>
+                            <span class="skill-chip"><i class="bi bi-robot" aria-hidden="true"></i>AI Chatbots</span>
+                            <span class="skill-chip"><i class="bi bi-mortarboard" aria-hidden="true"></i>Student Tools</span>
+                        </div>
+
+                        <h3 class="about-sub mt-4">Fun Facts</h3>
+                        <ul class="list-unstyled mt-2 mb-0 fs-5">
+                            <li class="d-flex mb-1"><span class="me-2 text-info chess-icon" aria-hidden="true">&#9822;</span><span>Plays chess</span></li>
+                            <li class="d-flex"><i class="bi bi-people me-2 text-info" aria-hidden="true"></i><span>Class representative &amp; department secretary during college</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <p class="section-tagline">A few things I've built</p>
+
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <img src="assets/images/proj-ai-mock.jpg" class="img-fluid project-img" alt="AI Mock Interview project preview" width="800" height="450" loading="lazy" decoding="async">
+                        <h3>AI_Mock_Interview</h3>
+                        <div class="mt-2">
+                            <span class="badge-tech">Python</span>
+                            <span class="badge-tech">Chatbot</span>
+                            <span class="badge-tech">AI</span>
+                        </div>
+                        <p class="mt-3">
+                            A Python chatbot-based AI project created to conduct realistic mock interviews for students. Built with Python and natural language processing to help candidates practise common interview questions and improve their responses.
+                        </p>
+                        <div class="mt-auto pt-3">
+                            <a href="https://github.com/shriharishmuthusivam/AI_Mock_Interview" target="_blank" rel="noopener noreferrer" class="btn-project">View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <img src="assets/images/proj-pincode.jpg" class="img-fluid project-img" alt="Pincode Finder project preview" width="800" height="450" loading="lazy" decoding="async">
+                        <h3>Pincode Finder</h3>
+                        <div class="mt-2">
+                            <span class="badge-tech">React</span>
+                            <span class="badge-tech">Node.js</span>
+                            <span class="badge-tech">Express</span>
+                            <span class="badge-tech">REST API</span>
+                        </div>
+                        <p class="mt-3">
+                            A full-stack REST API web app built with React, Node.js and Express to search Bengaluru pincodes and area names with live autocomplete suggestions. It demonstrates my skills in building and consuming modern JavaScript APIs.
+                        </p>
+                        <div class="mt-auto pt-3">
+                            <a href="https://github.com/shriharishmuthusivam/Bangalore-Pincode-Explorer" target="_blank" rel="noopener noreferrer" class="btn-project">View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <img src="assets/images/proj-symposium.jpg" class="img-fluid project-img" alt="Symposium Website project preview" width="800" height="450" loading="lazy" decoding="async">
+                        <h3>Symposium Website</h3>
+                        <div class="mt-2">
+                            <span class="badge-tech">Flask</span>
+                            <span class="badge-tech">SQLite</span>
+                            <span class="badge-tech">Jinja2</span>
+                            <span class="badge-tech">Bootstrap</span>
+                        </div>
+                        <p class="mt-3">
+                            A full-stack Flask event management system with SQLite database, student authentication, team registration, admin dashboard and CSV export. It showcases database-driven web development using Flask and Jinja2.
+                        </p>
+                        <div class="mt-auto pt-3">
+                            <a href="https://github.com/shriharishmuthusivam/SymposiumHub" target="_blank" rel="noopener noreferrer" class="btn-project">View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light rounded-pill px-4">More on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <p class="section-tagline">Technologies and tools I work with</p>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="card p-5">
+                        <h3 class="mb-1">Languages</h3>
+                        <div class="mt-3">
+                            <span class="skill-chip"><i class="bi bi-filetype-py" aria-hidden="true"></i>Python</span>
+                            <span class="skill-chip"><i class="bi bi-filetype-js" aria-hidden="true"></i>JavaScript</span>
+                            <span class="skill-chip"><i class="bi bi-filetype-html" aria-hidden="true"></i>HTML</span>
+                            <span class="skill-chip"><i class="bi bi-filetype-css" aria-hidden="true"></i>CSS</span>
+                        </div>
+
+                        <h3 class="mb-1 mt-5">Frameworks</h3>
+                        <div class="mt-3">
+                            <span class="skill-chip"><i class="bi bi-bootstrap" aria-hidden="true"></i>Bootstrap</span>
+                            <span class="skill-chip"><i class="bi bi-flask" aria-hidden="true"></i>Flask</span>
+                            <span class="skill-chip"><i class="bi bi-atom" aria-hidden="true"></i>React</span>
+                            <span class="skill-chip"><i class="bi bi-diagram-3" aria-hidden="true"></i>Node.js / Express</span>
+                        </div>
+
+                        <h3 class="mb-1 mt-5">Databases &amp; Tools</h3>
+                        <div class="mt-3">
+                            <span class="skill-chip"><i class="bi bi-database" aria-hidden="true"></i>SQLite</span>
+                            <span class="skill-chip"><i class="bi bi-git" aria-hidden="true"></i>Git &amp; GitHub</span>
+                            <span class="skill-chip"><i class="bi bi-hdd-network" aria-hidden="true"></i>REST APIs</span>
+                            <span class="skill-chip"><i class="bi bi-cpu" aria-hidden="true"></i>AI &amp; Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Experience &amp; Education</h2>
+            <p class="section-tagline">My journey so far</p>
+
+            <div class="card p-5">
+                <div class="timeline">
+                    <h3 class="timeline-group">Experience</h3>
+
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
+                        <div class="timeline-content">
+                            <h4>Web Development Intern</h4>
+                            <p class="muted-text mb-1">HODO Labs (Remote) · Jun 2026 – Present</p>
+                            <p class="mb-0"><span class="badge-tech">Ongoing</span></p>
+                            <ul class="mt-2 mb-0">
+                                <li>Contributed to the development and maintenance of responsive web applications using modern frontend technologies, collaborating with a cross-functional team through Git-based workflows.</li>
+                                <li>Participated in code reviews, testing, debugging and documentation, gaining hands-on experience with industry-standard software development practices and real-world projects.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
+                        <div class="timeline-content">
+                            <h4>Python Development Intern</h4>
+                            <p class="muted-text mb-1">Nitroware Technology, Coimbatore · May 2024 – Jun 2024</p>
+                            <ul class="mt-2 mb-0">
+                                <li>Strengthened Python programming and debugging skills.</li>
+                                <li>Gained hands-on exposure to real-time project implementation.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
+                        <div class="timeline-content">
+                            <h4>Artificial Intelligence Intern</h4>
+                            <p class="muted-text mb-1">Skillvertex (Virtual) · Sep 2023 – Oct 2023</p>
+                            <ul class="mt-2 mb-0">
+                                <li>Learned core AI and Machine Learning concepts with practical applications.</li>
+                                <li>Completed an assigned AI-based project independently.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3 class="timeline-group">Education</h3>
+
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
+                        <div class="timeline-content">
+                            <h4>M.Sc – Artificial Intelligence</h4>
+                            <p class="muted-text mb-1">St. Joseph College of Arts and Science · 2025 – 2027</p>
+                            <p class="mb-0"><span class="badge-tech">Ongoing</span></p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
+                        <div class="timeline-content">
+                            <h4>B.Sc – Computer Science</h4>
+                            <p class="muted-text mb-1">St. Joseph College of Arts and Science · 2022 – 2025</p>
+                            <p class="mb-0"><span class="badge-tech">Completed</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+
+    <section id="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements</h2>
+            <p class="section-tagline">Milestones I'm proud of</p>
+
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card p-4 h-100 text-center">
+                        <i class="bi bi-patch-check achievement-icon" aria-hidden="true"></i>
+                        <h3 class="mt-3">NIELIT AI Certification</h3>
+                        <p class="muted-text mb-0 mt-2">Artificial Intelligence in Tamil · Mar 2026</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card p-4 h-100 text-center">
+                        <i class="bi bi-award achievement-icon" aria-hidden="true"></i>
+                        <h3 class="mt-3">Skillvertex AI Certification</h3>
+                        <p class="muted-text mb-0 mt-2">Artificial Intelligence · 2023</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card p-4 h-100 text-center">
+                        <i class="bi bi-person-check achievement-icon" aria-hidden="true"></i>
+                        <h3 class="mt-3">Class Representative</h3>
+                        <p class="muted-text mb-0 mt-2">UG final year · PG first &amp; final year</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card p-4 h-100 text-center">
+                        <i class="bi bi-person-gear achievement-icon" aria-hidden="true"></i>
+                        <h3 class="mt-3">Department Secretary</h3>
+                        <p class="muted-text mb-0 mt-2">PG final year</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card p-4 h-100 text-center">
+                        <i class="bi bi-trophy achievement-icon" aria-hidden="true"></i>
+                        <h3 class="mt-3">District-Level Chess</h3>
+                        <p class="muted-text mb-0 mt-2">Competed with certificates &amp; medals</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-tagline">Let's connect and build something together</p>
+
+            <div class="card p-5 text-center contact-info mb-4">
+                <p class="fs-4"><i class="bi bi-telephone-fill" aria-hidden="true"></i> <a href="tel:+919443229919">+91 9443229919</a></p>
+                <p class="fs-4"><i class="bi bi-envelope-fill" aria-hidden="true"></i> <a href="mailto:shriharishmuthusivam@gmail.com">shriharishmuthusivam@gmail.com</a></p>
+                <p class="fs-4"><i class="bi bi-whatsapp" aria-hidden="true"></i> <a href="https://wa.me/919443229919" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+                <p class="fs-4"><i class="bi bi-linkedin" aria-hidden="true"></i> <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p>
+                <p class="fs-4"><i class="bi bi-github" aria-hidden="true"></i> <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer">GitHub Profile</a></p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card p-4 p-md-5">
+                        <h3 class="mb-4 text-center">Send a Message</h3>
+
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="cf-name">Full Name</label>
+                                    <input class="form-control" id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required placeholder="Your full name">
+                                    <div class="invalid-feedback" id="cf-name-error"></div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" for="cf-email">Email Address</label>
+                                    <input class="form-control" id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required placeholder="you@example.com">
+                                    <div class="invalid-feedback" id="cf-email-error"></div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label" for="cf-subject">Subject</label>
+                                <input class="form-control" id="cf-subject" name="subject" type="text" maxlength="150" required placeholder="What can I help with?">
+                                <div class="invalid-feedback" id="cf-subject-error"></div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label" for="cf-message">Message</label>
+                                <textarea class="form-control" id="cf-message" name="message" rows="5" maxlength="5000" required placeholder="Write your message here..."></textarea>
+                                <div class="invalid-feedback" id="cf-message-error"></div>
+                            </div>
+
+                            <div class="hp-field" aria-hidden="true">
+                                <label for="cf-company">Company</label>
+                                <input id="cf-company" name="company" type="text" tabindex="-1" autocomplete="off">
+                            </div>
+
+                            <div class="text-center">
+                                <button id="contact-submit" class="btn btn-submit" type="submit">
+                                    <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+                                    <span class="btn-label">Send Message</span>
+                                </button>
+                            </div>
+
+                            <p id="form-status" class="form-status text-center" role="status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <h4 class="footer-title">Created by Harish</h4>
+
+        <nav class="footer-links" aria-label="Footer">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-icons mt-3">
+            <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <i class="bi bi-github" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email">
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <p class="mt-3">© 2026 All Rights Reserved</p>
+        <p class="footer-note mt-2 mb-0">Built with <i class="bi bi-heart-fill" aria-hidden="true"></i> by Shri Harish V M</p>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+        <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- Site scripts -->
+    <script src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/contact.js"></script>
+
+</body>
+
+</html>

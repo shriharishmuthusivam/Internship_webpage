@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "default": "galeranchwill",
+    "production": "shriharish-portfolio-24c43"
+  },
+  "targets": {
+    "shriharish-portfolio-24c43": {
+      "hosting": {
+        "portfolio": [
+          "shriharish"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
