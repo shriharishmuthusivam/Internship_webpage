@@ -172,7 +172,7 @@
 
     var SECTION_IDS = [
         'home', 'about', 'experience', 'projects',
-        'skills', 'education', 'achievements', 'contact'
+        'skills', 'education', 'milestones', 'contact'
     ];
 
     function onMotionChange(matches) {
