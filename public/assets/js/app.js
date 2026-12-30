@@ -885,14 +885,14 @@
             ],
             secretary: [
                 {
-                    src: BASE + 'secretary-inauguration.jpg',
+                    src: BASE + 'secretary-batch-photo.jpg',
                     title: 'Department Secretary Recognition',
                     caption: 'Department Secretary recognition during the Secretary Batch inauguration with Vice Principal Rev. Dr. S. Arul, Department of Artificial Intelligence, St. Joseph\'s College (Autonomous), 14 July 2026.'
                 }
             ],
             vot: [
                 {
-                    src: BASE + 'vote-of-thanks.jpg',
+                    src: BASE + 'vot-ceremony-photo.jpg',
                     title: 'Vote of Thanks — Department Inauguration',
                     caption: 'Delivering the Vote of Thanks at the Department of Artificial Intelligence inauguration ceremony, St. Joseph\'s College (Autonomous), Tiruchirappalli, 14 July 2026.'
                 }
@@ -946,12 +946,12 @@
                     caption: 'AION 2K26 (VISION X) event collage — 13 February 2026, Department of Artificial Intelligence.'
                 },
                 {
-                    src: BASE + 'secretary-inauguration.jpg',
+                    src: BASE + 'secretary-batch-photo.jpg',
                     title: 'Secretary Batch Recognition',
                     caption: 'Department Secretary recognition — Secretary Batch inauguration, 14 July 2026.'
                 },
                 {
-                    src: BASE + 'vote-of-thanks.jpg',
+                    src: BASE + 'vot-ceremony-photo.jpg',
                     title: 'Vote of Thanks — Inauguration',
                     caption: 'Vote of Thanks at the Department of Artificial Intelligence inauguration, 14 July 2026.'
                 }
