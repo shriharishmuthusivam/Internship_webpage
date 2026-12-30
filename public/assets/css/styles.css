@@ -1267,7 +1267,7 @@ html[data-theme="light"] .theme-toggle .theme-moon {
 
 .about-highlights {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 16px;
 }
 
