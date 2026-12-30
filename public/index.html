@@ -1,578 +1,910 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="gmcWKWdK4eh6vxCFYTbtHgQjUWRXFwR9kZN4wRp1Qd0" />
-    <meta name="description" content="Portfolio of Shri Harish V M, M.Sc Artificial Intelligence student at St. Joseph College of Arts and Science — AI, web development and software projects built with Python, Flask, React and Node.js.">
-    <meta name="keywords" content="Shri Harish V M, AI student portfolio, M.Sc Artificial Intelligence, web developer, Python, Flask, React, Node.js, machine learning, portfolio">
+    <meta name="google-site-verification" content="gmcWKWdK4eh6vxCFYTbtHgQjUWRXFwR9kZN4wRp1Qd0">
+    <meta name="description" content="Portfolio of Shri Harish V M — AI developer, full-stack developer, and final-year M.Sc. Artificial Intelligence student building intelligent applications and modern web experiences with Python, React, Node.js, Flask, and REST APIs.">
+    <meta name="keywords" content="Shri Harish V M, AI Developer, Full Stack Developer, M.Sc Artificial Intelligence, Machine Learning, Python, React, Node.js, Flask, portfolio">
     <meta name="author" content="Shri Harish V M">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='%2338bdf8' font-family='Arial' font-weight='bold'>H</text></svg>">
-
-    <link rel="preconnect" href="https://cdn.jsdelivr.net">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://unpkg.com">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
-
+    <meta name="theme-color" content="#050812" id="meta-theme-color">
+    <meta name="color-scheme" content="dark light">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050812'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='url(%23g)'%3ESH%3C/text%3E%3C/svg%3E">
     <link rel="canonical" href="https://shriharish.web.app/">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="profile">
-    <meta property="og:site_name" content="Shri Harish V M - M.Sc AI Student">
-    <meta property="og:title" content="Shri Harish V M - M.Sc AI Student & Web Developer">
-    <meta property="og:description" content="Portfolio of Shri Harish V M, M.Sc Artificial Intelligence student at St. Joseph College of Arts and Science — AI, web development and software projects built with Python, Flask, React and Node.js.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Shri Harish V M — Portfolio">
+    <meta property="og:title" content="Shri Harish V M — AI Developer &amp; Full Stack Developer">
+    <meta property="og:description" content="Final-year M.Sc. Artificial Intelligence student and full-stack developer building intelligent systems and modern web experiences.">
     <meta property="og:url" content="https://shriharish.web.app/">
     <meta property="og:image" content="https://shriharish.web.app/assets/images/og-image.jpg">
     <meta property="og:image:width" content="1730">
     <meta property="og:image:height" content="909">
-    <meta property="og:image:alt" content="Shri Harish V M - M.Sc AI Student & Web Developer">
+    <meta property="og:image:alt" content="Shri Harish V M — AI Developer and Full Stack Developer portfolio">
 
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Shri Harish V M - M.Sc AI Student & Web Developer">
-    <meta name="twitter:description" content="Portfolio of Shri Harish V M, M.Sc Artificial Intelligence student at St. Joseph College of Arts and Science — AI, web development and software projects built with Python, Flask, React and Node.js.">
+    <meta name="twitter:title" content="Shri Harish V M — AI Developer &amp; Full Stack Developer">
+    <meta name="twitter:description" content="Final-year M.Sc. Artificial Intelligence student and full-stack developer building intelligent systems and modern web experiences.">
     <meta name="twitter:image" content="https://shriharish.web.app/assets/images/og-image.jpg">
-    <meta name="twitter:image:alt" content="Shri Harish V M - M.Sc AI Student & Web Developer">
+    <meta name="twitter:image:alt" content="Shri Harish V M — AI Developer and Full Stack Developer portfolio">
 
-    <!-- Structured Data -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@graph": [
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "name": "Shri Harish V M",
+          "url": "https://shriharish.web.app/",
+          "image": "https://shriharish.web.app/assets/images/myphoto.jpg",
+          "jobTitle": "AI Developer & Full Stack Developer",
+          "email": "mailto:shriharishmuthusivam@gmail.com",
+          "telephone": "+919443229919",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mayiladuthurai",
+            "addressRegion": "Tamil Nadu",
+            "addressCountry": "IN"
+          },
+          "alumniOf": [
             {
-                "@type": "Person",
-                "name": "Shri Harish V M",
-                "url": "https://shriharish.web.app/",
-                "image": "https://shriharish.web.app/assets/images/myphoto.jpg",
-                "jobTitle": "M.Sc Artificial Intelligence Student",
-                "alumniOf": {
-                    "@type": "CollegeOrUniversity",
-                    "name": "St. Joseph College of Arts and Science"
-                },
-                "email": "mailto:shriharishmuthusivam@gmail.com",
-                "telephone": "+919443229919",
-                "sameAs": [
-                    "https://github.com/shriharishmuthusivam",
-                    "https://www.linkedin.com/in/shri-harish/"
-                ],
-                "knowsAbout": [
-                    "Artificial Intelligence",
-                    "Machine Learning",
-                    "Web Development",
-                    "Python",
-                    "Flask",
-                    "React",
-                    "REST APIs"
-                ]
+              "@type": "CollegeOrUniversity",
+              "name": "St. Joseph's College (Autonomous), Tiruchirappalli"
             },
             {
-                "@type": "WebSite",
-                "name": "Shri Harish V M - Portfolio",
-                "url": "https://shriharish.web.app/",
-                "inLanguage": "en"
+              "@type": "CollegeOrUniversity",
+              "name": "St. Joseph College of Arts and Science"
             }
-        ]
+          ],
+          "sameAs": [
+            "https://github.com/shriharishmuthusivam",
+            "https://www.linkedin.com/in/shri-harish/"
+          ],
+          "knowsAbout": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Full Stack Development",
+            "Python",
+            "React",
+            "Node.js",
+            "Flask",
+            "REST APIs"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "name": "Shri Harish V M — Portfolio",
+          "url": "https://shriharish.web.app/",
+          "inLanguage": "en"
+        }
+      ]
     }
     </script>
 
-    <title>Shri Harish V M — M.Sc AI Student & Web Developer Portfolio</title>
+    <title>Shri Harish V M — AI Developer &amp; Full Stack Developer</title>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script>
+        (function () {
+            document.documentElement.classList.add('js');
+            try {
+                var saved = localStorage.getItem('theme');
+                var theme = saved === 'light' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <noscript>
+        <style>
+            .reveal, .reveal-up, .reveal-left, .reveal-right { opacity: 1 !important; transform: none !important; }
+        </style>
+    </noscript>
 
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Site styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/app.js" defer></script>
 </head>
-
 <body>
 
-    <div id="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
 
-    <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <div id="particles-js" aria-hidden="true"></div>
-    <div class="blob blob1" aria-hidden="true"></div>
-    <div class="blob blob2" aria-hidden="true"></div>
-    <div class="blob blob3" aria-hidden="true"></div>
-    <canvas id="matrix" aria-hidden="true"></canvas>
-
-    <div class="social-sidebar">
-        <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-            <i class="bi bi-github" aria-hidden="true"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-            <i class="bi bi-linkedin" aria-hidden="true"></i>
-        </a>
-        <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email">
-            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
-        </a>
+    <div class="bg-stage" aria-hidden="true">
+        <div class="bg-grid"></div>
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-orb bg-orb-3"></div>
     </div>
 
-    <!-- Navbar -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Shri Harish V M — Home">
+                <span class="brand-mark" aria-hidden="true">SH</span>
+                <span class="brand-text">Shri Harish<span class="brand-dot">.</span></span>
+            </a>
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#home">Harish</a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="menu">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <nav class="nav-wrap" aria-label="Primary navigation">
+                <ul class="nav-list" id="nav-menu">
+                    <li><a class="nav-link active" href="#home" aria-current="page">Home</a></li>
+                    <li><a class="nav-link" href="#about">About</a></li>
+                    <li><a class="nav-link" href="#experience">Experience</a></li>
+                    <li><a class="nav-link" href="#projects">Projects</a></li>
+                    <li><a class="nav-link" href="#skills">Skills</a></li>
+                    <li><a class="nav-link" href="#education">Education</a></li>
+                    <li><a class="nav-link" href="#achievements">Achievements</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-mobile-cta">
+                        <a class="btn btn-primary btn-sm" href="assets/documents/resume.pdf" download><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/></svg><span>Resume</span></a>
+                    </li>
                 </ul>
-            </div>
+            </nav>
 
-            <button id="theme-toggle" class="btn btn-outline-light rounded-pill" type="button" aria-pressed="false" aria-label="Switch to light mode">
-                <span class="theme-icon" aria-hidden="true">🌙</span>
-            </button>
+            <div class="header-actions">
+                <button type="button" id="theme-toggle" class="icon-btn theme-toggle" aria-label="Switch to light mode" aria-pressed="false" title="Toggle color theme">
+                    <span class="theme-sun"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg></span>
+                    <span class="theme-moon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286"/><path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"/></svg></span>
+                </button>
+                <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+            </div>
         </div>
-    </nav>
+    </header>
+    <div class="nav-backdrop" id="nav-backdrop" hidden aria-hidden="true"></div>
 
     <main id="main-content" tabindex="-1">
+        <section class="hero section" id="home" aria-labelledby="hero-heading">
+            <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <span class="availability-badge reveal">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        Available for Internships
+                    </span>
 
-    <!-- Hero Section -->
+                    <p class="hero-greeting reveal">Hi, I'm</p>
+                    <h1 id="hero-heading" class="hero-name reveal">Shri Harish <span class="text-gradient">V M</span></h1>
 
-    <section class="hero" id="home">
-        <div class="container">
-            <img src="assets/images/myphoto.jpg" alt="Portrait of Shri Harish V M" width="220" height="220" fetchpriority="high" decoding="async">
+                    <p class="hero-role reveal" aria-label="AI Developer, Full Stack Developer, Machine Learning Enthusiast, Software Developer">
+                        <span class="hero-role-prefix">I'm a </span><span class="typed-text" id="typed-role" aria-hidden="true">AI Developer</span><span class="typed-caret" aria-hidden="true"></span>
+                    </p>
 
-            <span class="availability-badge"><i class="bi bi-circle-fill" aria-hidden="true"></i> Available for Internships</span>
+                    <h2 class="hero-headline reveal">Building Intelligent Solutions &amp; Modern Web Experiences.</h2>
+                    <p class="hero-intro reveal">I'm a final-year M.Sc. Artificial Intelligence student, AI developer, and full-stack web developer passionate about creating practical applications, intelligent systems, and modern digital experiences.</p>
 
-            <h1>Hello, I'm Shri Harish</h1>
+                    <div class="hero-actions reveal">
+                        <a href="#projects" class="btn btn-primary">View My Projects <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/></svg></a>
+                        <a href="assets/documents/resume.pdf" class="btn btn-secondary" download><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/></svg> Download Resume</a>
+                        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                    </div>
 
-            <p>I am a <span class="typing"></span></p>
+                    <div class="hero-bottom reveal">
+                        <div class="hero-socials" aria-label="Social profiles">
 
-            <div class="mt-4">
-                <a href="#projects" class="btn btn-custom">View Projects</a>
-                <a href="assets/documents/resume.pdf" class="btn btn-outline-light rounded-pill px-4" download>Download Resume</a>
-            </div>
-        </div>
+                        <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></a>
+                        <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a>
+                        <a href="https://wa.me/919443229919" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg></a>
+                        <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email" title="Email"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg></a>
 
-        <a href="#about" class="scroll-down" aria-label="Scroll to About section">
-            <i class="bi bi-chevron-down" aria-hidden="true"></i>
-        </a>
-    </section>
-
-    <!-- About Section -->
-
-    <section id="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <p class="section-tagline">Get to know who I am and what I do</p>
-
-            <div class="row align-items-center">
-                <div class="col-md-5 mb-4">
-                    <img src="assets/images/myphoto.jpg" class="img-fluid about-img" alt="Portrait of Shri Harish V M" width="440" height="440" loading="lazy" decoding="async">
-
-                    <div class="about-social">
-                        <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-                            <i class="bi bi-github" aria-hidden="true"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-                            <i class="bi bi-linkedin" aria-hidden="true"></i>
-                        </a>
-                        <a href="https://wa.me/919443229919" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                            <i class="bi bi-whatsapp" aria-hidden="true"></i>
-                        </a>
-                        <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email">
-                            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
-                        </a>
+                        </div>
+                        <p class="hero-location"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></svg><span>Mayiladuthurai, Tamil Nadu</span></p>
                     </div>
                 </div>
 
-                <div class="col-md-7 about-content">
-                    <div class="card p-5">
-                        <p class="fs-5">
-                            I am Shri Harish V M, an M.Sc Artificial Intelligence student pursuing my postgraduation (2025-2027) at St. Joseph College of Arts and Science. I am currently growing as a Web Development Intern at HODO Labs, passionate about Artificial Intelligence, Machine Learning, Web Development and Software Technologies.
-                        </p>
-                        <p class="fs-5">
-                            I enjoy building AI projects, modern websites and learning new technologies to improve my technical skills. I work with Python, Flask, React, Node.js and REST APIs to create end-to-end web applications and AI tools.
-                        </p>
-                        <p class="fs-5">
-                            My goal is to build a strong career in AI and software development.
-                        </p>
+                <div class="hero-visual reveal" aria-label="Profile portrait">
+                    <div class="portrait-stage">
+                        <div class="orbit orbit-outer" aria-hidden="true"><span class="orbit-dot"></span></div>
+                        <div class="orbit orbit-inner" aria-hidden="true"></div>
+                        <div class="portrait-glow" aria-hidden="true"></div>
 
-                        <h3 class="about-sub mt-4">Interests</h3>
-                        <div class="mt-2">
-                            <span class="skill-chip"><i class="bi bi-code-slash" aria-hidden="true"></i>Web Development</span>
-                            <span class="skill-chip"><i class="bi bi-robot" aria-hidden="true"></i>AI Chatbots</span>
-                            <span class="skill-chip"><i class="bi bi-mortarboard" aria-hidden="true"></i>Student Tools</span>
+                        <div class="portrait-frame">
+                            <img src="assets/images/myphoto.jpg" alt="Portrait of Shri Harish V M" width="440" height="440" fetchpriority="high" decoding="async">
                         </div>
 
-                        <h3 class="about-sub mt-4">Fun Facts</h3>
-                        <ul class="list-unstyled mt-2 mb-0 fs-5">
-                            <li class="d-flex mb-1"><span class="me-2 text-info chess-icon" aria-hidden="true">&#9822;</span><span>Plays chess</span></li>
-                            <li class="d-flex"><i class="bi bi-people me-2 text-info" aria-hidden="true"></i><span>Class representative &amp; department secretary during college</span></li>
+                        <span class="float-chip float-chip-1" aria-hidden="true"><img src="assets/icons/tech/python.svg" alt="" width="18" height="18"> Python</span>
+                        <span class="float-chip float-chip-2" aria-hidden="true"><img src="assets/icons/tech/react.svg" alt="" width="18" height="18"> React</span>
+                        <span class="float-chip float-chip-3" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5z"/><path d="M5.5.5a.5.5 0 0 0-1 0V2A2.5 2.5 0 0 0 2 4.5H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2A2.5 2.5 0 0 0 4.5 14v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14a2.5 2.5 0 0 0 2.5-2.5h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14A2.5 2.5 0 0 0 11.5 2V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1zm1 4.5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3A1.5 1.5 0 0 1 6.5 5"/></svg> AI &amp; ML</span>
+                        <span class="float-chip float-chip-4" aria-hidden="true"><img src="assets/icons/tech/nodejs.svg" alt="" width="18" height="18"> Node.js</span>
+
+                        <div class="hero-role-card" aria-hidden="true">
+                            <span class="role-card-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5"/><path d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85z"/></svg></span>
+                            <span class="role-card-text">
+                                <strong>Web Development Intern</strong>
+                                <span>HODO Labs · Current Role</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+                <span class="mouse" aria-hidden="true"><span class="mouse-wheel"></span></span>
+                <span class="scroll-label">Scroll to explore</span>
+            </a>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container">
+
+            <div class="section-head reveal">
+                <p class="section-kicker"><span class="kicker-num">01</span><span class="kicker-line" aria-hidden="true"></span>About Me</p>
+                <div class="section-head-row">
+                    <h2 class="section-title" id="about-title">Get to know <span class="text-gradient">who I am</span></h2>
+                    
+                </div>
+                <p class="section-subtitle">Curious by nature, builder by choice — turning ideas into practical software.</p>
+            </div>
+
+                <div class="about-grid">
+                    <aside class="card profile-card reveal-left" aria-label="Profile summary">
+                        <div class="profile-top">
+                            <div class="profile-avatar-wrap">
+                                <img src="assets/images/myphoto.jpg" alt="Shri Harish V M" width="96" height="96" loading="lazy" decoding="async" class="profile-avatar">
+                                <span class="online-badge" title="Open to internships" aria-label="Open to internships"></span>
+                            </div>
+                            <div>
+                                <h3 class="profile-name">Shri Harish V M</h3>
+                                <p class="profile-sub">AI &amp; Full Stack Developer</p>
+                            </div>
+                        </div>
+
+                        <ul class="profile-meta">
+                            <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/><path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/></svg><span>M.Sc. Artificial Intelligence <small>2025 – 2027 · Final Year</small></span></li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5"/><path d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85z"/></svg><span>Web Development Intern <small>HODO Labs · Remote</small></span></li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></svg><span>Mayiladuthurai, Tamil Nadu <small>India</small></span></li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg><span class="meta-email"><a href="mailto:shriharishmuthusivam@gmail.com">shriharishmuthusivam@gmail.com</a></span></li>
+                        </ul>
+
+                        <div class="profile-card-actions">
+                            <a href="assets/documents/resume.pdf" class="btn btn-primary btn-block" download><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/></svg> Resume</a>
+                            <div class="profile-socials" aria-label="Social links">
+
+                        <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></a>
+                        <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a>
+                        <a href="https://wa.me/919443229919" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg></a>
+                        <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email" title="Email"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg></a>
+
+                            </div>
+                        </div>
+                    </aside>
+
+                    <div class="about-main reveal-right">
+                        <div class="card about-text-card">
+                            <h3 class="card-heading">Where AI meets clean, useful software</h3>
+                            <p>I'm Shri Harish V M, a final-year <strong>M.Sc. Artificial Intelligence</strong> student and Web Development Intern at <strong>HODO Labs</strong>. I enjoy working at the intersection of intelligent systems and intuitive interfaces — building applications that are genuinely useful to the people who use them.</p>
+                            <p>From full-stack platforms with AI-driven workflows to responsive web applications and REST APIs, I like owning features end to end. I work across <strong>Python, React, Node.js, Flask, Express, and MongoDB</strong>, and I'm comfortable collaborating in Git-based teams through code reviews, testing, and debugging.</p>
+                            <p>Alongside building software, I've served in student leadership roles and competed in district-level chess — experiences that sharpened my communication, ownership, and strategic thinking.</p>
+
+                            <div class="interests-block">
+                                <h4 class="sub-label">Interests &amp; Focus Areas</h4>
+                                <div class="chip-row">
+                                    <span class="chip"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/></svg> Web Development</span>
+                                    <span class="chip"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5z"/><path d="M5.5.5a.5.5 0 0 0-1 0V2A2.5 2.5 0 0 0 2 4.5H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2A2.5 2.5 0 0 0 4.5 14v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14a2.5 2.5 0 0 0 2.5-2.5h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14A2.5 2.5 0 0 0 11.5 2V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1zm1 4.5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3A1.5 1.5 0 0 1 6.5 5"/></svg> Artificial Intelligence</span>
+                                    <span class="chip"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M6 3.5A1.5 1.5 0 0 1 7.5 2h1A1.5 1.5 0 0 1 10 3.5v1A1.5 1.5 0 0 1 8.5 6v1H14a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-1 0V8h-5v.5a.5.5 0 0 1-1 0V8h-5v.5a.5.5 0 0 1-1 0v-1A.5.5 0 0 1 2 7h5.5V6A1.5 1.5 0 0 1 6 4.5zm-6 8A1.5 1.5 0 0 1 1.5 10h1A1.5 1.5 0 0 1 4 11.5v1A1.5 1.5 0 0 1 2.5 14h-1A1.5 1.5 0 0 1 0 12.5zm6 0A1.5 1.5 0 0 1 7.5 10h1a1.5 1.5 0 0 1 1.5 1.5v1A1.5 1.5 0 0 1 8.5 14h-1A1.5 1.5 0 0 1 6 12.5zm6 0a1.5 1.5 0 0 1 1.5-1.5h1a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5z"/></svg> Machine Learning</span>
+                                    <span class="chip"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.5a1 1 0 0 0-.8.4l-1.9 2.533a1 1 0 0 1-1.6 0L5.3 12.4a1 1 0 0 0-.8-.4H2a2 2 0 0 1-2-2zm3.5 1a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm0 2.5a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm0 2.5a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1z"/></svg> AI Chatbots</span>
+                                    <span class="chip"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.27 3.27a.997.997 0 0 0 1.414 0l1.586-1.586a.997.997 0 0 0 0-1.414l-3.27-3.27a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3q0-.405-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814zm9.646 10.646a.5.5 0 0 1 .708 0l2.914 2.915a.5.5 0 0 1-.707.707l-2.915-2.914a.5.5 0 0 1 0-.708M3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026z"/></svg> Software Engineering</span>
+                                    <span class="chip"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/><path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/></svg> Student Tools</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-highlights">
+                            <div class="highlight-box">
+                                <span class="highlight-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></svg></span>
+                                <div>
+                                    <h4>Campus Leadership</h4>
+                                    <p>Class Representative &amp; Department Secretary</p>
+                                </div>
+                            </div>
+                            <div class="highlight-box">
+                                <span class="highlight-icon">&#9822;</span>
+                                <div>
+                                    <h4>Chess Enthusiast</h4>
+                                    <p>District-level competitor with medals</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-grid" data-stagger>
+                    <div class="card stat-card reveal">
+                        <span class="stat-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/><path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/></svg></span>
+                        <p class="stat-value"><span class="stat-number">2</span></p>
+                        <p class="stat-label">Degrees in CS &amp; AI</p>
+                    </div>
+                    <div class="card stat-card reveal">
+                        <span class="stat-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5"/><path d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85z"/></svg></span>
+                        <p class="stat-value"><span class="stat-number">3</span></p>
+                        <p class="stat-label">Technical Internships</p>
+                    </div>
+                    <div class="card stat-card reveal">
+                        <span class="stat-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M12.17 9.53c2.307-2.592 3.278-4.684 3.641-6.218.21-.887.214-1.58.16-2.065a3.6 3.6 0 0 0-.108-.563 2 2 0 0 0-.078-.23V.453c-.073-.164-.168-.234-.352-.295a2 2 0 0 0-.16-.045 4 4 0 0 0-.57-.093c-.49-.044-1.19-.03-2.08.188-1.536.374-3.618 1.343-6.161 3.604l-2.4.238h-.006a2.55 2.55 0 0 0-1.524.734L.15 7.17a.512.512 0 0 0 .433.868l1.896-.271c.28-.04.592.013.955.132.232.076.437.16.655.248l.203.083c.196.816.66 1.58 1.275 2.195.613.614 1.376 1.08 2.191 1.277l.082.202c.089.218.173.424.249.657.118.363.172.676.132.956l-.271 1.9a.512.512 0 0 0 .867.433l2.382-2.386c.41-.41.668-.949.732-1.526zm.11-3.699c-.797.8-1.93.961-2.528.362-.598-.6-.436-1.733.361-2.532.798-.799 1.93-.96 2.528-.361s.437 1.732-.36 2.531Z"/><path d="M5.205 10.787a7.6 7.6 0 0 0 1.804 1.352c-1.118 1.007-4.929 2.028-5.054 1.903-.126-.127.737-4.189 1.839-5.18.346.69.837 1.35 1.411 1.925"/></svg></span>
+                        <p class="stat-value"><span class="stat-number">3</span></p>
+                        <p class="stat-label">Featured Full-Stack &amp; AI Projects</p>
+                    </div>
+                    <div class="card stat-card reveal">
+                        <span class="stat-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="m8 0 1.669.864 1.858.282.842 1.68 1.337 1.32L13.4 6l.306 1.854-1.337 1.32-.842 1.68-1.858.282L8 12l-1.669-.864-1.858-.282-.842-1.68-1.337-1.32L2.6 6l-.306-1.854 1.337-1.32.842-1.68L6.331.864z"/><path d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z"/></svg></span>
+                        <p class="stat-value"><span class="stat-number">2</span></p>
+                        <p class="stat-label">Campus Leadership Roles</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experience" aria-labelledby="experience-title">
+            <div class="container">
+
+            <div class="section-head reveal">
+                <p class="section-kicker"><span class="kicker-num">02</span><span class="kicker-line" aria-hidden="true"></span>Experience</p>
+                <div class="section-head-row">
+                    <h2 class="section-title" id="experience-title">Professional <span class="text-gradient">Internships</span></h2>
+                    <a href="#projects" class="head-link">See what I built <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/></svg></a>
+                </div>
+                <p class="section-subtitle">Hands-on experience across web development, Python engineering, and applied AI.</p>
+            </div>
+                <p class="section-context-note reveal">All roles below are internships (remote / virtual and on-site), spanning 2023 to present.</p>
+
+                <div class="exp-timeline" id="exp-timeline">
+                    <div class="timeline-rail" aria-hidden="true"><span id="timeline-fill"></span></div>
+
+                    <div class="timeline-entry">
+                        <span class="timeline-node" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/></svg></span>
+                        <article class="card exp-card reveal">
+                            <div class="exp-top">
+                                <div>
+                                    <h3 class="exp-role">Web Development Intern</h3>
+                                    <p class="exp-org">HODO Labs <span class="exp-sep" aria-hidden="true">&middot;</span> Remote</p>
+                                </div>
+                                <div class="exp-badges">
+                                    <span class="date-pill"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/><path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/></svg>Jun 2026 – Present</span>
+                                    <span class="status-pill status-ongoing"><span class="pulse-dot" aria-hidden="true"></span>Ongoing</span>
+                                </div>
+                            </div>
+                            <ul class="exp-points">
+                                    <li>Build and maintain responsive web application features with modern frontend technologies, collaborating with a cross-functional team through Git-based workflows.</li>
+                                    <li>Contribute to code reviews, testing, debugging, and technical documentation, applying industry-standard development practices on real-world projects.</li>
+                            </ul>
+                            <div class="tag-row"><span class="badge-tech">Web Development</span><span class="badge-tech">Git & GitHub</span><span class="badge-tech">Code Reviews</span><span class="badge-tech">Testing & Debugging</span></div>
+                        </article>
+                    </div>
+                    <div class="timeline-entry">
+                        <span class="timeline-node" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M2.114 8.063V7.9c1.005-.102 1.497-.615 1.497-1.6V4.503c0-1.094.39-1.538 1.354-1.538h.273V2h-.376C3.25 2 2.49 2.759 2.49 4.352v1.524c0 1.094-.376 1.456-1.49 1.456v1.299c1.114 0 1.49.362 1.49 1.456v1.524c0 1.593.759 2.352 2.372 2.352h.376v-.964h-.273c-.964 0-1.354-.444-1.354-1.538V9.663c0-.984-.492-1.497-1.497-1.6M13.886 7.9v.163c-1.005.103-1.497.616-1.497 1.6v1.798c0 1.094-.39 1.538-1.354 1.538h-.273v.964h.376c1.613 0 2.372-.759 2.372-2.352v-1.524c0-1.094.376-1.456 1.49-1.456V7.332c-1.114 0-1.49-.362-1.49-1.456V4.352C13.51 2.759 12.75 2 11.138 2h-.376v.964h.273c.964 0 1.354.444 1.354 1.538V6.3c0 .984.492 1.497 1.497 1.6"/></svg></span>
+                        <article class="card exp-card reveal">
+                            <div class="exp-top">
+                                <div>
+                                    <h3 class="exp-role">Python Development Intern</h3>
+                                    <p class="exp-org">Nitroware Technology <span class="exp-sep" aria-hidden="true">&middot;</span> Coimbatore</p>
+                                </div>
+                                <div class="exp-badges">
+                                    <span class="date-pill"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/><path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/></svg>May 2024 – Jun 2024</span>
+                                    <span class="status-pill">Internship</span>
+                                </div>
+                            </div>
+                            <ul class="exp-points">
+                                    <li>Strengthened core Python programming, logical problem-solving, and debugging skills through structured hands-on exercises.</li>
+                                    <li>Gained practical exposure to real-time project implementation and translating requirements into working code.</li>
+                            </ul>
+                            <div class="tag-row"><span class="badge-tech">Python</span><span class="badge-tech">Debugging</span><span class="badge-tech">Problem Solving</span></div>
+                        </article>
+                    </div>
+                    <div class="timeline-entry">
+                        <span class="timeline-node" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5z"/><path d="M5.5.5a.5.5 0 0 0-1 0V2A2.5 2.5 0 0 0 2 4.5H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2A2.5 2.5 0 0 0 4.5 14v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14a2.5 2.5 0 0 0 2.5-2.5h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14A2.5 2.5 0 0 0 11.5 2V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1zm1 4.5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3A1.5 1.5 0 0 1 6.5 5"/></svg></span>
+                        <article class="card exp-card reveal">
+                            <div class="exp-top">
+                                <div>
+                                    <h3 class="exp-role">Artificial Intelligence Intern</h3>
+                                    <p class="exp-org">Skillvertex <span class="exp-sep" aria-hidden="true">&middot;</span> Virtual</p>
+                                </div>
+                                <div class="exp-badges">
+                                    <span class="date-pill"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/><path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/></svg>Sep 2023 – Oct 2023</span>
+                                    <span class="status-pill">Internship</span>
+                                </div>
+                            </div>
+                            <ul class="exp-points">
+                                    <li>Learned core Artificial Intelligence and Machine Learning concepts and their practical applications.</li>
+                                    <li>Completed an assigned AI-based project independently, working through data handling and model workflow fundamentals.</li>
+                            </ul>
+                            <div class="tag-row"><span class="badge-tech">Artificial Intelligence</span><span class="badge-tech">Machine Learning</span><span class="badge-tech">AI Project</span></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+<section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+
+            <div class="section-head reveal">
+                <p class="section-kicker"><span class="kicker-num">03</span><span class="kicker-line" aria-hidden="true"></span>Projects</p>
+                <div class="section-head-row">
+                    <h2 class="section-title" id="projects-title">Featured <span class="text-gradient">Projects</span></h2>
+                    <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" class="head-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg> More on GitHub</a>
+                </div>
+                <p class="section-subtitle">Real applications I've designed and built — explore the stack, features, and code.</p>
+            </div>
+
+                <div class="project-toolbar reveal">
+                    <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects<span class="filter-count">3</span></button><button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">Artificial Intelligence<span class="filter-count">1</span></button><button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Development<span class="filter-count">2</span></button><button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full Stack<span class="filter-count">3</span></button>
+                    </div>
+                    <p id="filter-status" class="sr-only" aria-live="polite">Showing all 3 projects</p>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+
+                    <article class="card project-card reveal" data-categories="ai fullstack" data-key="ai-mock">
+                        <div class="project-media">
+                            <img src="assets/images/proj-ai-mock.jpg" alt="AI Mock Interview web platform project preview" width="800" height="450" loading="lazy" decoding="async">
+                            <span class="project-cat-badge cat-ai">AI + Full Stack</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">AI Mock Interview</h3>
+                            <div class="tag-row"><span class="badge-tech">React</span><span class="badge-tech">Node.js</span><span class="badge-tech">Express</span><span class="badge-tech">MongoDB</span><span class="badge-tech">Groq / Gemini API</span></div>
+                            <p class="project-desc">AI-powered mock interview platform that generates syllabus-based questions with LLM failover, evaluates responses, and delivers detailed PDF feedback reports.</p>
+                            <ul class="project-features">
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>Syllabus & class-difficulty interviews powered by Groq with automatic Gemini failover</span></li>
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>JWT-based Student, Interviewer & Admin portals with Excel student import</span></li>
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>Automated PDF performance reports emailed via SMTP plus live sessions & proctoring</span></li>
+                            </ul>
+                            <div class="project-contribution">
+                                <span class="contrib-label">My Contribution</span>
+                                <p>Designed and built the React frontend, Express REST API, MongoDB schemas, multi-role authentication, and Groq/Gemini AI integration with PDF reporting.</p>
+                            </div>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-secondary btn-sm js-project-details" data-project="ai-mock" aria-haspopup="dialog">
+                                    Details <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></svg>
+                                </button>
+                                <a href="https://github.com/shriharishmuthusivam/AI_Mock_Interview" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" aria-label="View AI Mock Interview source code on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card project-card reveal" data-categories="web fullstack" data-key="pincode">
+                        <div class="project-media">
+                            <img src="assets/images/proj-pincode.jpg" alt="Pincode Finder search interface project preview" width="800" height="450" loading="lazy" decoding="async">
+                            <span class="project-cat-badge cat-web">Full Stack Web</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Pincode Finder</h3>
+                            <div class="tag-row"><span class="badge-tech">React</span><span class="badge-tech">Node.js</span><span class="badge-tech">Express</span><span class="badge-tech">REST API</span></div>
+                            <p class="project-desc">Responsive pincode explorer for Bengaluru with bidirectional search, debounced autocomplete, and a live REST API backend.</p>
+                            <ul class="project-features">
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>Bidirectional lookup: search areas by pincode or pincodes by area name</span></li>
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>Live autocomplete suggestions with input validation and friendly error states</span></li>
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>Real-time API health indicator and responsive mobile-first UI</span></li>
+                            </ul>
+                            <div class="project-contribution">
+                                <span class="contrib-label">My Contribution</span>
+                                <p>Built the Express REST API endpoints for pincode and area queries and the React user interface with live autocomplete and validation.</p>
+                            </div>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-secondary btn-sm js-project-details" data-project="pincode" aria-haspopup="dialog">
+                                    Details <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></svg>
+                                </button>
+                                <a href="https://github.com/shriharishmuthusivam/Bangalore-Pincode-Explorer" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" aria-label="View Pincode Finder source code on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card project-card reveal" data-categories="web fullstack" data-key="symposium">
+                        <div class="project-media">
+                            <img src="assets/images/proj-symposium.jpg" alt="College symposium management website project preview" width="800" height="450" loading="lazy" decoding="async">
+                            <span class="project-cat-badge cat-fullstack">Web Application</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Symposium Website</h3>
+                            <div class="tag-row"><span class="badge-tech">Python</span><span class="badge-tech">Flask</span><span class="badge-tech">SQLite</span><span class="badge-tech">Jinja2</span><span class="badge-tech">Bootstrap</span></div>
+                            <p class="project-desc">Full-stack college symposium management system handling secure team registrations, event coordination, gallery, and admin analytics.</p>
+                            <ul class="project-features">
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>Secure user authentication with hashed passwords, sessions & password recovery</span></li>
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>Team event registration with automatic team ID generation</span></li>
+                                <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg><span>Admin dashboard with live registration monitoring, CSV export & gallery management</span></li>
+                            </ul>
+                            <div class="project-contribution">
+                                <span class="contrib-label">My Contribution</span>
+                                <p>Built the Flask backend, SQLite data models, authentication flows, registration logic, and admin dashboard templates.</p>
+                            </div>
+                            <div class="project-actions">
+                                <button type="button" class="btn btn-secondary btn-sm js-project-details" data-project="symposium" aria-haspopup="dialog">
+                                    Details <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></svg>
+                                </button>
+                                <a href="https://github.com/shriharishmuthusivam/SymposiumHub" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" aria-label="View Symposium Website source code on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+
+            <div class="section-head reveal">
+                <p class="section-kicker"><span class="kicker-num">04</span><span class="kicker-line" aria-hidden="true"></span>Skills & Stack</p>
+                <div class="section-head-row">
+                    <h2 class="section-title" id="skills-title">Technologies I <span class="text-gradient">work with</span></h2>
+                    
+                </div>
+                <p class="section-subtitle">A practical toolkit spanning languages, full-stack frameworks, AI concepts, databases, and developer tools.</p>
+            </div>
+                <div class="skills-bento">
+
+                    <div class="card skill-group-card span-2 reveal">
+                        <div class="skill-group-head">
+                            <span class="skill-group-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/></svg></span>
+                            <div>
+                                <h3>Programming</h3>
+                                <p>Languages I use to build logic, services, and scripts</p>
+                            </div>
+                        </div>
+                        <ul class="skill-pills">
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/python.svg" alt="Python" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">Python</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/javascript.svg" alt="JavaScript" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">JavaScript</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/java.svg" alt="Java" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">Java</span></li>
+                        </ul>
+                    </div>
+                    <div class="card skill-group-card span-2 reveal">
+                        <div class="skill-group-head">
+                            <span class="skill-group-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855q-.215.403-.395.872c.705.157 1.472.257 2.282.287zM4.249 3.539q.214-.577.481-1.078a7 7 0 0 1 .597-.933A7 7 0 0 0 3.051 3.05q.544.277 1.198.49zM3.509 7.5c.036-1.07.188-2.087.436-3.008a9 9 0 0 1-1.565-.667A6.96 6.96 0 0 0 1.018 7.5zm1.4-2.741a12.3 12.3 0 0 0-.4 2.741H7.5V5.091c-.91-.03-1.783-.145-2.591-.332M8.5 5.09V7.5h2.99a12.3 12.3 0 0 0-.399-2.741c-.808.187-1.681.301-2.591.332zM4.51 8.5c.035.987.176 1.914.399 2.741A13.6 13.6 0 0 1 7.5 10.91V8.5zm3.99 0v2.409c.91.03 1.783.145 2.591.332.223-.827.364-1.754.4-2.741zm-3.282 3.696q.18.469.395.872c.552 1.035 1.218 1.65 1.887 1.855V11.91c-.81.03-1.577.13-2.282.287zm.11 2.276a7 7 0 0 1-.598-.933 9 9 0 0 1-.481-1.079 8.4 8.4 0 0 0-1.198.49 7 7 0 0 0 2.276 1.522zm-1.383-2.964A13.4 13.4 0 0 1 3.508 8.5h-2.49a6.96 6.96 0 0 0 1.362 3.675c.47-.258.995-.482 1.565-.667m6.728 2.964a7 7 0 0 0 2.275-1.521 8.4 8.4 0 0 0-1.197-.49 9 9 0 0 1-.481 1.078 7 7 0 0 1-.597.933M8.5 11.909v3.014c.67-.204 1.335-.82 1.887-1.855q.216-.403.395-.872A12.6 12.6 0 0 0 8.5 11.91zm3.555-.401c.57.185 1.095.409 1.565.667A6.96 6.96 0 0 0 14.982 8.5h-2.49a13.4 13.4 0 0 1-.437 3.008M14.982 7.5a6.96 6.96 0 0 0-1.362-3.675c-.47.258-.995.482-1.565.667.248.92.4 1.938.437 3.008zM11.27 2.461q.266.502.482 1.078a8.4 8.4 0 0 0 1.196-.49 7 7 0 0 0-2.275-1.52c.218.283.418.597.597.932m-.488 1.343a8 8 0 0 0-.395-.872C9.835 1.897 9.17 1.282 8.5 1.077V4.09c.81-.03 1.577-.13 2.282-.287z"/></svg></span>
+                            <div>
+                                <h3>Web Development</h3>
+                                <p>Frontend interfaces, backend APIs, and responsive UI</p>
+                            </div>
+                        </div>
+                        <ul class="skill-pills">
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/html5.svg" alt="HTML" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">HTML</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/css3.svg" alt="CSS" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">CSS</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/javascript.svg" alt="JavaScript" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">JavaScript</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/react.svg" alt="React" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">React</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/nodejs.svg" alt="Node.js" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">Node.js</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/flask.svg" alt="Flask" class="tech-logo tech-logo-mono" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">Flask</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/express.svg" alt="Express.js" class="tech-logo tech-logo-mono" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">Express.js</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/bootstrap.svg" alt="Bootstrap" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">Bootstrap</span></li>
+                        </ul>
+                    </div>
+                    <div class="card skill-group-card span-2 reveal">
+                        <div class="skill-group-head">
+                            <span class="skill-group-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5z"/><path d="M5.5.5a.5.5 0 0 0-1 0V2A2.5 2.5 0 0 0 2 4.5H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2A2.5 2.5 0 0 0 4.5 14v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14a2.5 2.5 0 0 0 2.5-2.5h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14A2.5 2.5 0 0 0 11.5 2V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1zm1 4.5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3A1.5 1.5 0 0 1 6.5 5"/></svg></span>
+                            <div>
+                                <h3>Artificial Intelligence</h3>
+                                <p>Applied AI concepts explored through study and projects</p>
+                            </div>
+                        </div>
+                        <ul class="skill-pills">
+                                <li class="skill-pill"><span class="tech-icon-wrap tech-icon-inline"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon tech-inline-svg" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.73 1.73 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.73 1.73 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.73 1.73 0 0 0 3.407 2.31zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"/></svg></span><span class="skill-pill-text">Artificial Intelligence</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap tech-icon-inline"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon tech-inline-svg" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M6 3.5A1.5 1.5 0 0 1 7.5 2h1A1.5 1.5 0 0 1 10 3.5v1A1.5 1.5 0 0 1 8.5 6v1H14a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-1 0V8h-5v.5a.5.5 0 0 1-1 0V8h-5v.5a.5.5 0 0 1-1 0v-1A.5.5 0 0 1 2 7h5.5V6A1.5 1.5 0 0 1 6 4.5zm-6 8A1.5 1.5 0 0 1 1.5 10h1A1.5 1.5 0 0 1 4 11.5v1A1.5 1.5 0 0 1 2.5 14h-1A1.5 1.5 0 0 1 0 12.5zm6 0A1.5 1.5 0 0 1 7.5 10h1a1.5 1.5 0 0 1 1.5 1.5v1A1.5 1.5 0 0 1 8.5 14h-1A1.5 1.5 0 0 1 6 12.5zm6 0a1.5 1.5 0 0 1 1.5-1.5h1a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5z"/></svg></span><span class="skill-pill-text">Machine Learning</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap tech-icon-inline"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon tech-inline-svg" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5z"/><path d="M5.5.5a.5.5 0 0 0-1 0V2A2.5 2.5 0 0 0 2 4.5H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2A2.5 2.5 0 0 0 4.5 14v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14a2.5 2.5 0 0 0 2.5-2.5h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14A2.5 2.5 0 0 0 11.5 2V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1zm1 4.5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3A1.5 1.5 0 0 1 6.5 5"/></svg></span><span class="skill-pill-text">Deep Learning</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap tech-icon-inline"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon tech-inline-svg" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.5a1 1 0 0 0-.8.4l-1.9 2.533a1 1 0 0 1-1.6 0L5.3 12.4a1 1 0 0 0-.8-.4H2a2 2 0 0 1-2-2zm3.5 1a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm0 2.5a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm0 2.5a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1z"/></svg></span><span class="skill-pill-text">Natural Language Processing</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap tech-icon-inline"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon tech-inline-svg" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/></svg></span><span class="skill-pill-text">Generative AI</span></li>
+                        </ul>
+                    </div>
+                    <div class="card skill-group-card span-3 reveal">
+                        <div class="skill-group-head">
+                            <span class="skill-group-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M3.904 1.777C4.978 1.289 6.427 1 8 1s3.022.289 4.096.777C13.125 2.245 14 2.993 14 4s-.875 1.755-1.904 2.223C11.022 6.711 9.573 7 8 7s-3.022-.289-4.096-.777C2.875 5.755 2 5.007 2 4s.875-1.755 1.904-2.223"/><path d="M2 6.161V7c0 1.007.875 1.755 1.904 2.223C4.978 9.71 6.427 10 8 10s3.022-.289 4.096-.777C13.125 8.755 14 8.007 14 7v-.839c-.457.432-1.004.751-1.49.972C11.278 7.693 9.682 8 8 8s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/><path d="M2 9.161V10c0 1.007.875 1.755 1.904 2.223C4.978 12.711 6.427 13 8 13s3.022-.289 4.096-.777C13.125 11.755 14 11.007 14 10v-.839c-.457.432-1.004.751-1.49.972-1.232.56-2.828.867-4.51.867s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/><path d="M2 12.161V13c0 1.007.875 1.755 1.904 2.223C4.978 15.711 6.427 16 8 16s3.022-.289 4.096-.777C13.125 14.755 14 14.007 14 13v-.839c-.457.432-1.004.751-1.49.972-1.232.56-2.828.867-4.51.867s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/></svg></span>
+                            <div>
+                                <h3>Databases</h3>
+                                <p>Relational, document, and cloud data stores</p>
+                            </div>
+                        </div>
+                        <ul class="skill-pills">
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/mysql.svg" alt="MySQL" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">MySQL</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/mongodb.svg" alt="MongoDB" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">MongoDB</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/firebase.svg" alt="Firebase" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">Firebase</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/sqlite.svg" alt="SQLite" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">SQLite</span></li>
+                        </ul>
+                    </div>
+                    <div class="card skill-group-card span-3 reveal">
+                        <div class="skill-group-head">
+                            <span class="skill-group-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.27 3.27a.997.997 0 0 0 1.414 0l1.586-1.586a.997.997 0 0 0 0-1.414l-3.27-3.27a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3q0-.405-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814zm9.646 10.646a.5.5 0 0 1 .708 0l2.914 2.915a.5.5 0 0 1-.707.707l-2.915-2.914a.5.5 0 0 1 0-.708M3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026z"/></svg></span>
+                            <div>
+                                <h3>Tools & Platforms</h3>
+                                <p>Daily workflow, collaboration, and API integration</p>
+                            </div>
+                        </div>
+                        <ul class="skill-pills">
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/git.svg" alt="Git" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">Git</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/github.svg" alt="GitHub" class="tech-logo tech-logo-mono" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">GitHub</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap"><img src="assets/icons/tech/vscode.svg" alt="VS Code" class="tech-logo" width="28" height="28" loading="lazy" decoding="async"></span><span class="skill-pill-text">VS Code</span></li>
+                                <li class="skill-pill"><span class="tech-icon-wrap tech-icon-inline"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon tech-inline-svg" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M2.114 8.063V7.9c1.005-.102 1.497-.615 1.497-1.6V4.503c0-1.094.39-1.538 1.354-1.538h.273V2h-.376C3.25 2 2.49 2.759 2.49 4.352v1.524c0 1.094-.376 1.456-1.49 1.456v1.299c1.114 0 1.49.362 1.49 1.456v1.524c0 1.593.759 2.352 2.372 2.352h.376v-.964h-.273c-.964 0-1.354-.444-1.354-1.538V9.663c0-.984-.492-1.497-1.497-1.6M13.886 7.9v.163c-1.005.103-1.497.616-1.497 1.6v1.798c0 1.094-.39 1.538-1.354 1.538h-.273v.964h.376c1.613 0 2.372-.759 2.372-2.352v-1.524c0-1.094.376-1.456 1.49-1.456V7.332c-1.114 0-1.49-.362-1.49-1.456V4.352C13.51 2.759 12.75 2 11.138 2h-.376v.964h.273c.964 0 1.354.444 1.354 1.538V6.3c0 .984.492 1.497 1.497 1.6"/></svg></span><span class="skill-pill-text">REST APIs</span></li>
                         </ul>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+<section class="section" id="education" aria-labelledby="education-title">
+            <div class="container">
 
-    <!-- Projects Section -->
-
-    <section id="projects">
-        <div class="container">
-            <h2 class="section-title">My Projects</h2>
-            <p class="section-tagline">A few things I've built</p>
-
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <div class="card p-4 h-100">
-                        <img src="assets/images/proj-ai-mock.jpg" class="img-fluid project-img" alt="AI Mock Interview project preview" width="800" height="450" loading="lazy" decoding="async">
-                        <h3>AI_Mock_Interview</h3>
-                        <div class="mt-2">
-                            <span class="badge-tech">Python</span>
-                            <span class="badge-tech">Chatbot</span>
-                            <span class="badge-tech">AI</span>
-                        </div>
-                        <p class="mt-3">
-                            A Python chatbot-based AI project created to conduct realistic mock interviews for students. Built with Python and natural language processing to help candidates practise common interview questions and improve their responses.
-                        </p>
-                        <div class="mt-auto pt-3">
-                            <a href="https://github.com/shriharishmuthusivam/AI_Mock_Interview" target="_blank" rel="noopener noreferrer" class="btn-project">View on GitHub</a>
-                        </div>
-                    </div>
+            <div class="section-head reveal">
+                <p class="section-kicker"><span class="kicker-num">05</span><span class="kicker-line" aria-hidden="true"></span>Education</p>
+                <div class="section-head-row">
+                    <h2 class="section-title" id="education-title">Academic <span class="text-gradient">Journey</span></h2>
+                    
                 </div>
-
-                <div class="col-md-4 mb-4">
-                    <div class="card p-4 h-100">
-                        <img src="assets/images/proj-pincode.jpg" class="img-fluid project-img" alt="Pincode Finder project preview" width="800" height="450" loading="lazy" decoding="async">
-                        <h3>Pincode Finder</h3>
-                        <div class="mt-2">
-                            <span class="badge-tech">React</span>
-                            <span class="badge-tech">Node.js</span>
-                            <span class="badge-tech">Express</span>
-                            <span class="badge-tech">REST API</span>
-                        </div>
-                        <p class="mt-3">
-                            A full-stack REST API web app built with React, Node.js and Express to search Bengaluru pincodes and area names with live autocomplete suggestions. It demonstrates my skills in building and consuming modern JavaScript APIs.
-                        </p>
-                        <div class="mt-auto pt-3">
-                            <a href="https://github.com/shriharishmuthusivam/Bangalore-Pincode-Explorer" target="_blank" rel="noopener noreferrer" class="btn-project">View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4 mb-4">
-                    <div class="card p-4 h-100">
-                        <img src="assets/images/proj-symposium.jpg" class="img-fluid project-img" alt="Symposium Website project preview" width="800" height="450" loading="lazy" decoding="async">
-                        <h3>Symposium Website</h3>
-                        <div class="mt-2">
-                            <span class="badge-tech">Flask</span>
-                            <span class="badge-tech">SQLite</span>
-                            <span class="badge-tech">Jinja2</span>
-                            <span class="badge-tech">Bootstrap</span>
-                        </div>
-                        <p class="mt-3">
-                            A full-stack Flask event management system with SQLite database, student authentication, team registration, admin dashboard and CSV export. It showcases database-driven web development using Flask and Jinja2.
-                        </p>
-                        <div class="mt-auto pt-3">
-                            <a href="https://github.com/shriharishmuthusivam/SymposiumHub" target="_blank" rel="noopener noreferrer" class="btn-project">View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
+                <p class="section-subtitle">A strong foundation in computer science, now specializing in artificial intelligence.</p>
             </div>
 
-            <div class="text-center mt-4">
-                <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light rounded-pill px-4">More on GitHub</a>
-            </div>
-        </div>
-    </section>
+                <div class="edu-track">
+                    <div class="edu-line" aria-hidden="true"></div>
 
-    <!-- Skills Section -->
-
-    <section id="skills">
-        <div class="container">
-            <h2 class="section-title">My Skills</h2>
-            <p class="section-tagline">Technologies and tools I work with</p>
-
-            <div class="row justify-content-center">
-                <div class="col-lg-10">
-                    <div class="card p-5">
-                        <h3 class="mb-1">Languages</h3>
-                        <div class="mt-3">
-                            <span class="skill-chip"><i class="bi bi-filetype-py" aria-hidden="true"></i>Python</span>
-                            <span class="skill-chip"><i class="bi bi-filetype-js" aria-hidden="true"></i>JavaScript</span>
-                            <span class="skill-chip"><i class="bi bi-filetype-html" aria-hidden="true"></i>HTML</span>
-                            <span class="skill-chip"><i class="bi bi-filetype-css" aria-hidden="true"></i>CSS</span>
+                    <article class="card edu-card reveal">
+                        <div class="edu-node-row">
+                            <span class="edu-node" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/><path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/></svg></span>
+                            <span class="edu-step">Step 01</span>
                         </div>
-
-                        <h3 class="mb-1 mt-5">Frameworks</h3>
-                        <div class="mt-3">
-                            <span class="skill-chip"><i class="bi bi-bootstrap" aria-hidden="true"></i>Bootstrap</span>
-                            <span class="skill-chip"><i class="bi bi-flask" aria-hidden="true"></i>Flask</span>
-                            <span class="skill-chip"><i class="bi bi-atom" aria-hidden="true"></i>React</span>
-                            <span class="skill-chip"><i class="bi bi-diagram-3" aria-hidden="true"></i>Node.js / Express</span>
+                        <div class="edu-meta-row">
+                            <span class="date-pill"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/><path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/></svg>2025 – 2027</span>
+                            <span class="status-pill status-ongoing"><span class="pulse-dot" aria-hidden="true"></span>Final-Year &middot; Ongoing</span>
                         </div>
+                        <h3 class="edu-degree">M.Sc. Artificial Intelligence</h3>
+                        <p class="edu-school"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M4 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zM4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM7.5 5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM4.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z"/><path d="M2 1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zm11 0H3v14h3v-2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V15h3z"/></svg> St. Joseph's College (Autonomous), Tiruchirappalli</p>
+                        <p class="edu-desc">Postgraduate specialization focused on artificial intelligence, machine learning, data-driven systems, and intelligent software design.</p>
+                        <ul class="edu-highlights">
+                            <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg> Class Representative in PG first and final year</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg> Department Secretary during PG final year</li>
+                        </ul>
+                    </article>
 
-                        <h3 class="mb-1 mt-5">Databases &amp; Tools</h3>
-                        <div class="mt-3">
-                            <span class="skill-chip"><i class="bi bi-database" aria-hidden="true"></i>SQLite</span>
-                            <span class="skill-chip"><i class="bi bi-git" aria-hidden="true"></i>Git &amp; GitHub</span>
-                            <span class="skill-chip"><i class="bi bi-hdd-network" aria-hidden="true"></i>REST APIs</span>
-                            <span class="skill-chip"><i class="bi bi-cpu" aria-hidden="true"></i>AI &amp; Machine Learning</span>
+                    <article class="card edu-card reveal">
+                        <div class="edu-node-row">
+                            <span class="edu-node edu-node-done" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/><path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/></svg></span>
+                            <span class="edu-step">Step 02</span>
                         </div>
-                    </div>
+                        <div class="edu-meta-row">
+                            <span class="date-pill"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/><path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/></svg>2022 – 2025</span>
+                            <span class="status-pill status-completed"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg> Completed</span>
+                        </div>
+                        <h3 class="edu-degree">B.Sc. Computer Science</h3>
+                        <p class="edu-school"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M4 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zM4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM7.5 5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM4.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z"/><path d="M2 1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zm11 0H3v14h3v-2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V15h3z"/></svg> St. Joseph College of Arts and Science</p>
+                        <p class="edu-desc">Undergraduate foundation in programming, data structures, databases, software development, and computer science fundamentals.</p>
+                        <ul class="edu-highlights">
+                            <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg> Class Representative in UG final year</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/></svg> Competed in district-level chess tournaments</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Experience & Education Section -->
+        <section class="section" id="achievements" aria-labelledby="achievements-title">
+            <div class="container">
 
-    <section id="experience">
-        <div class="container">
-            <h2 class="section-title">Experience &amp; Education</h2>
-            <p class="section-tagline">My journey so far</p>
+            <div class="section-head reveal">
+                <p class="section-kicker"><span class="kicker-num">06</span><span class="kicker-line" aria-hidden="true"></span>Achievements</p>
+                <div class="section-head-row">
+                    <h2 class="section-title" id="achievements-title">Milestones &amp; <span class="text-gradient">Recognition</span></h2>
+                    
+                </div>
+                <p class="section-subtitle">Certifications, leadership responsibilities, event organizing, and competitive chess.</p>
+            </div>
+                <div class="ach-grid">
 
-            <div class="card p-5">
-                <div class="timeline">
-                    <h3 class="timeline-group">Experience</h3>
-
-                    <div class="timeline-item">
-                        <div class="timeline-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
-                        <div class="timeline-content">
-                            <h4>Web Development Intern</h4>
-                            <p class="muted-text mb-1">HODO Labs (Remote) · Jun 2026 – Present</p>
-                            <p class="mb-0"><span class="badge-tech">Ongoing</span></p>
-                            <ul class="mt-2 mb-0">
-                                <li>Contributed to the development and maintenance of responsive web applications using modern frontend technologies, collaborating with a cross-functional team through Git-based workflows.</li>
-                                <li>Participated in code reviews, testing, debugging and documentation, gaining hands-on experience with industry-standard software development practices and real-world projects.</li>
-                            </ul>
+                    <article class="card ach-card reveal">
+                        <div class="ach-top">
+                            <span class="ach-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"/></svg></span>
+                            <span class="ach-tag">Certification</span>
                         </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
-                        <div class="timeline-content">
-                            <h4>Python Development Intern</h4>
-                            <p class="muted-text mb-1">Nitroware Technology, Coimbatore · May 2024 – Jun 2024</p>
-                            <ul class="mt-2 mb-0">
-                                <li>Strengthened Python programming and debugging skills.</li>
-                                <li>Gained hands-on exposure to real-time project implementation.</li>
-                            </ul>
+                        <h3>NIELIT AI Certification</h3>
+                        <p class="ach-meta">Artificial Intelligence in Tamil &middot; NIELIT (Virtual) &middot; Mar 2026</p>
+                        <p class="ach-desc">Completed the NIELIT Artificial Intelligence in Tamil certification program, building practical foundations in AI concepts in a virtual learning environment.</p>
+                    </article>
+                    <article class="card ach-card reveal">
+                        <div class="ach-top">
+                            <span class="ach-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="m8 0 1.669.864 1.858.282.842 1.68 1.337 1.32L13.4 6l.306 1.854-1.337 1.32-.842 1.68-1.858.282L8 12l-1.669-.864-1.858-.282-.842-1.68-1.337-1.32L2.6 6l-.306-1.854 1.337-1.32.842-1.68L6.331.864z"/><path d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z"/></svg></span>
+                            <span class="ach-tag">Certification</span>
                         </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
-                        <div class="timeline-content">
-                            <h4>Artificial Intelligence Intern</h4>
-                            <p class="muted-text mb-1">Skillvertex (Virtual) · Sep 2023 – Oct 2023</p>
-                            <ul class="mt-2 mb-0">
-                                <li>Learned core AI and Machine Learning concepts with practical applications.</li>
-                                <li>Completed an assigned AI-based project independently.</li>
-                            </ul>
+                        <h3>Skillvertex AI Certification</h3>
+                        <p class="ach-meta">Artificial Intelligence &middot; 2023</p>
+                        <p class="ach-desc">Earned the Skillvertex certification in Artificial Intelligence alongside hands-on internship training in core AI and machine learning workflows.</p>
+                    </article>
+                    <article class="card ach-card reveal">
+                        <div class="ach-top">
+                            <span class="ach-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm4.5 0a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1zM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6m5 2.755C12.146 12.825 10.623 12 8 12s-4.146.826-5 1.755V14a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1z"/></svg></span>
+                            <span class="ach-tag">Leadership</span>
                         </div>
-                    </div>
-
-                    <h3 class="timeline-group">Education</h3>
-
-                    <div class="timeline-item">
-                        <div class="timeline-icon"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
-                        <div class="timeline-content">
-                            <h4>M.Sc – Artificial Intelligence</h4>
-                            <p class="muted-text mb-1">St. Joseph College of Arts and Science · 2025 – 2027</p>
-                            <p class="mb-0"><span class="badge-tech">Ongoing</span></p>
+                        <h3>Department Secretary</h3>
+                        <p class="ach-meta">PG Final Year &middot; Department of Computer Science &amp; AI</p>
+                        <p class="ach-desc">Represented postgraduate students in the department, coordinating academic communication and supporting departmental events and activities.</p>
+                    </article>
+                    <article class="card ach-card reveal">
+                        <div class="ach-top">
+                            <span class="ach-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></svg></span>
+                            <span class="ach-tag">Leadership</span>
                         </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-icon"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
-                        <div class="timeline-content">
-                            <h4>B.Sc – Computer Science</h4>
-                            <p class="muted-text mb-1">St. Joseph College of Arts and Science · 2022 – 2025</p>
-                            <p class="mb-0"><span class="badge-tech">Completed</span></p>
+                        <h3>Class Representative</h3>
+                        <p class="ach-meta">UG Final Year &middot; PG First &amp; Final Year</p>
+                        <p class="ach-desc">Elected to represent classmates across three academic years, bridging communication between students and faculty throughout UG and PG studies.</p>
+                    </article>
+                    <article class="card ach-card reveal">
+                        <div class="ach-top">
+                            <span class="ach-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/><path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/></svg></span>
+                            <span class="ach-tag">Organizing</span>
                         </div>
-                    </div>
+                        <h3>Symposium Organizing Experience</h3>
+                        <p class="ach-meta">College Technical Symposium</p>
+                        <p class="ach-desc">Supported symposium coordination and student registrations, and built a full-stack symposium management web app to streamline team sign-ups and admin tracking.</p>
+                    </article>
+                    <article class="card ach-card reveal">
+                        <div class="ach-top">
+                            <span class="ach-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M2.5.5A.5.5 0 0 1 3 0h10a.5.5 0 0 1 .5.5q0 .807-.034 1.536a3 3 0 1 1-1.133 5.89c-.79 1.865-1.878 2.777-2.833 3.011v2.173l1.425.356c.194.048.377.135.537.255L13.3 15.1a.5.5 0 0 1-.3.9H3a.5.5 0 0 1-.3-.9l1.838-1.379c.16-.12.343-.207.537-.255L6.5 13.11v-2.173c-.955-.234-2.043-1.146-2.833-3.012a3 3 0 1 1-1.132-5.89A33 33 0 0 1 2.5.5m.099 2.54a2 2 0 0 0 .72 3.935c-.333-1.05-.588-2.346-.72-3.935m10.083 3.935a2 2 0 0 0 .72-3.935c-.133 1.59-.388 2.885-.72 3.935"/></svg></span>
+                            <span class="ach-tag">Achievement</span>
+                        </div>
+                        <h3>District-Level Chess</h3>
+                        <p class="ach-meta">Certificates &amp; Medals</p>
+                        <p class="ach-desc">Competed in district-level chess tournaments and earned certificates and medals — sharpening strategic thinking, patience, and decision-making under pressure.</p>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Achievements Section -->
+        <section class="section" id="contact" aria-labelledby="contact-title">
+            <div class="container">
 
-    <section id="achievements">
-        <div class="container">
-            <h2 class="section-title">Achievements</h2>
-            <p class="section-tagline">Milestones I'm proud of</p>
-
-            <div class="row justify-content-center">
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="card p-4 h-100 text-center">
-                        <i class="bi bi-patch-check achievement-icon" aria-hidden="true"></i>
-                        <h3 class="mt-3">NIELIT AI Certification</h3>
-                        <p class="muted-text mb-0 mt-2">Artificial Intelligence in Tamil · Mar 2026</p>
-                    </div>
+            <div class="section-head reveal">
+                <p class="section-kicker"><span class="kicker-num">07</span><span class="kicker-line" aria-hidden="true"></span>Contact</p>
+                <div class="section-head-row">
+                    <h2 class="section-title" id="contact-title">Let's build something <span class="text-gradient">together</span></h2>
+                    
                 </div>
-
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="card p-4 h-100 text-center">
-                        <i class="bi bi-award achievement-icon" aria-hidden="true"></i>
-                        <h3 class="mt-3">Skillvertex AI Certification</h3>
-                        <p class="muted-text mb-0 mt-2">Artificial Intelligence · 2023</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="card p-4 h-100 text-center">
-                        <i class="bi bi-person-check achievement-icon" aria-hidden="true"></i>
-                        <h3 class="mt-3">Class Representative</h3>
-                        <p class="muted-text mb-0 mt-2">UG final year · PG first &amp; final year</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="card p-4 h-100 text-center">
-                        <i class="bi bi-person-gear achievement-icon" aria-hidden="true"></i>
-                        <h3 class="mt-3">Department Secretary</h3>
-                        <p class="muted-text mb-0 mt-2">PG final year</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="card p-4 h-100 text-center">
-                        <i class="bi bi-trophy achievement-icon" aria-hidden="true"></i>
-                        <h3 class="mt-3">District-Level Chess</h3>
-                        <p class="muted-text mb-0 mt-2">Competed with certificates &amp; medals</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-
-    <section id="contact">
-        <div class="container">
-            <h2 class="section-title">Contact Me</h2>
-            <p class="section-tagline">Let's connect and build something together</p>
-
-            <div class="card p-5 text-center contact-info mb-4">
-                <p class="fs-4"><i class="bi bi-telephone-fill" aria-hidden="true"></i> <a href="tel:+919443229919">+91 9443229919</a></p>
-                <p class="fs-4"><i class="bi bi-envelope-fill" aria-hidden="true"></i> <a href="mailto:shriharishmuthusivam@gmail.com">shriharishmuthusivam@gmail.com</a></p>
-                <p class="fs-4"><i class="bi bi-whatsapp" aria-hidden="true"></i> <a href="https://wa.me/919443229919" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
-                <p class="fs-4"><i class="bi bi-linkedin" aria-hidden="true"></i> <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p>
-                <p class="fs-4"><i class="bi bi-github" aria-hidden="true"></i> <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer">GitHub Profile</a></p>
+                <p class="section-subtitle">Open to internship opportunities, AI projects, and full-stack collaborations.</p>
             </div>
 
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="card p-4 p-md-5">
-                        <h3 class="mb-4 text-center">Send a Message</h3>
-
-                        <form id="contact-form" class="contact-form" novalidate>
-                            <div class="row">
-                                <div class="col-md-6 mb-3">
-                                    <label class="form-label" for="cf-name">Full Name</label>
-                                    <input class="form-control" id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required placeholder="Your full name">
-                                    <div class="invalid-feedback" id="cf-name-error"></div>
-                                </div>
-                                <div class="col-md-6 mb-3">
-                                    <label class="form-label" for="cf-email">Email Address</label>
-                                    <input class="form-control" id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required placeholder="you@example.com">
-                                    <div class="invalid-feedback" id="cf-email-error"></div>
-                                </div>
-                            </div>
-
-                            <div class="mb-3">
-                                <label class="form-label" for="cf-subject">Subject</label>
-                                <input class="form-control" id="cf-subject" name="subject" type="text" maxlength="150" required placeholder="What can I help with?">
-                                <div class="invalid-feedback" id="cf-subject-error"></div>
-                            </div>
-
-                            <div class="mb-3">
-                                <label class="form-label" for="cf-message">Message</label>
-                                <textarea class="form-control" id="cf-message" name="message" rows="5" maxlength="5000" required placeholder="Write your message here..."></textarea>
-                                <div class="invalid-feedback" id="cf-message-error"></div>
-                            </div>
-
-                            <div class="hp-field" aria-hidden="true">
-                                <label for="cf-company">Company</label>
-                                <input id="cf-company" name="company" type="text" tabindex="-1" autocomplete="off">
-                            </div>
-
-                            <div class="text-center">
-                                <button id="contact-submit" class="btn btn-submit" type="submit">
-                                    <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
-                                    <span class="btn-label">Send Message</span>
-                                </button>
-                            </div>
-
-                            <p id="form-status" class="form-status text-center" role="status" aria-live="polite"></p>
-                        </form>
+                <div class="contact-hero-card reveal">
+                    <div class="contact-hero-glow" aria-hidden="true"></div>
+                    <div class="contact-hero-content">
+                        <span class="availability-badge">
+                            <span class="pulse-dot" aria-hidden="true"></span>
+                            Available for Internships
+                        </span>
+                        <h3>Have an opportunity or project in mind?</h3>
+                        <p>I'm currently in my final year of M.Sc. Artificial Intelligence and always happy to talk about AI, full-stack development, and internship opportunities. Reach out directly — no middleman, no forms.</p>
+                        <div class="contact-cta-row">
+                            <a href="mailto:shriharishmuthusivam@gmail.com" class="btn btn-primary btn-lg"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg> Email Me</a>
+                            <a href="assets/documents/resume.pdf" class="btn btn-secondary btn-lg" download><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/></svg> Download Resume</a>
+                            <a href="assets/documents/resume.pdf" class="btn btn-ghost btn-lg" target="_blank" rel="noopener noreferrer">Preview Resume <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/><path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/></svg></a>
+                        </div>
+                        <p class="contact-loc-note"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></svg> Based in Mayiladuthurai, Tamil Nadu &middot; Open to remote &amp; relocation</p>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
+                <div class="contact-grid" data-stagger>
+
+                    <a class="card contact-card reveal" href="mailto:shriharishmuthusivam@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg></span>
+                        <span class="contact-card-body">
+                            <span class="contact-card-label">Email Me</span>
+                            <span class="contact-card-value">shriharishmuthusivam@gmail.com</span>
+                        </span>
+                        <span class="contact-card-arrow" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></svg></span>
+                    </a>
+                    <a class="card contact-card reveal" href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></span>
+                        <span class="contact-card-body">
+                            <span class="contact-card-label">LinkedIn</span>
+                            <span class="contact-card-value">linkedin.com/in/shri-harish</span>
+                        </span>
+                        <span class="contact-card-arrow" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></svg></span>
+                    </a>
+                    <a class="card contact-card reveal" href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></span>
+                        <span class="contact-card-body">
+                            <span class="contact-card-label">GitHub</span>
+                            <span class="contact-card-value">github.com/shriharishmuthusivam</span>
+                        </span>
+                        <span class="contact-card-arrow" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></svg></span>
+                    </a>
+                    <a class="card contact-card reveal" href="https://wa.me/919443229919" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg></span>
+                        <span class="contact-card-body">
+                            <span class="contact-card-label">WhatsApp</span>
+                            <span class="contact-card-value">Chat directly</span>
+                        </span>
+                        <span class="contact-card-arrow" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></svg></span>
+                    </a>
+                    <a class="card contact-card reveal" href="tel:+919443229919">
+                        <span class="contact-card-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/></svg></span>
+                        <span class="contact-card-body">
+                            <span class="contact-card-label">Phone</span>
+                            <span class="contact-card-value">+91 9443229919</span>
+                        </span>
+                        <span class="contact-card-arrow" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></svg></span>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a class="brand" href="#home">
+                        <span class="brand-mark" aria-hidden="true">SH</span>
+                        <span class="brand-text">Shri Harish<span class="brand-dot">.</span></span>
+                    </a>
+                    <p>Building intelligent solutions and modern web experiences with clean, thoughtful code.</p>
+                    <div class="footer-socials" aria-label="Social profiles">
 
-    <footer>
-        <h4 class="footer-title">Created by Harish</h4>
+                        <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></a>
+                        <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a>
+                        <a href="https://wa.me/919443229919" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg></a>
+                        <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email" title="Email"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg></a>
 
-        <nav class="footer-links" aria-label="Footer">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#achievements">Achievements</a>
-            <a href="#contact">Contact</a>
-        </nav>
+                    </div>
+                </div>
 
-        <div class="footer-icons mt-3">
-            <a href="https://github.com/shriharishmuthusivam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-                <i class="bi bi-github" aria-hidden="true"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/shri-harish/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-                <i class="bi bi-linkedin" aria-hidden="true"></i>
-            </a>
-            <a href="mailto:shriharishmuthusivam@gmail.com" aria-label="Send email">
-                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
-            </a>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <h2 class="footer-heading">Quick Links</h2>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#achievements">Achievements</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-contact-col">
+                    <h2 class="footer-heading">Get in Touch</h2>
+                    <a class="footer-mail" href="mailto:shriharishmuthusivam@gmail.com"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg> <span>shriharishmuthusivam@gmail.com</span></a>
+                    <a class="footer-mail" href="assets/documents/resume.pdf" download><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/></svg> <span>Download Resume (PDF)</span></a>
+                    <p class="footer-loc"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></svg> Mayiladuthurai, Tamil Nadu</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shri Harish V M. All rights reserved.</p>
+                <p class="footer-made">Designed &amp; built by Shri Harish V M <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314"/></svg></p>
+            </div>
         </div>
-
-        <p class="mt-3">© 2026 All Rights Reserved</p>
-        <p class="footer-note mt-2 mb-0">Built with <i class="bi bi-heart-fill" aria-hidden="true"></i> by Shri Harish V M</p>
     </footer>
 
-    <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
-        <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    <div class="modal-backdrop" id="project-modal" hidden>
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-overview">
+            <div class="modal-header">
+                <span class="modal-kicker" id="modal-kicker">Project Details</span>
+                <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close project details">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/></svg>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-scroll-region" tabindex="0">
+                <div class="modal-media">
+                    <img id="modal-image" src="assets/images/proj-ai-mock.jpg" alt="" width="800" height="450">
+                </div>
+                <h2 class="modal-title" id="modal-title"></h2>
+                <div class="tag-row" id="modal-tags"></div>
+                <div class="modal-section">
+                    <h3>Overview</h3>
+                    <p id="modal-overview"></p>
+                </div>
+                <div class="modal-section">
+                    <h3>Tech Stack Breakdown</h3>
+                    <dl class="stack-list" id="modal-stack"></dl>
+                </div>
+                <div class="modal-section">
+                    <h3>Key Features</h3>
+                    <ul class="modal-feature-list" id="modal-features"></ul>
+                </div>
+                <div class="modal-section modal-contrib-box">
+                    <h3>My Contribution</h3>
+                    <p id="modal-contribution"></p>
+                </div>
+            </div>
+            <div class="modal-footer" id="modal-actions"></div>
+        </div>
+    </div>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/></svg>
     </button>
-
-    <!-- Libraries -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-
-    <!-- Site scripts -->
-    <script src="assets/js/app.js"></script>
-    <script type="module" src="assets/js/contact.js"></script>
-
 </body>
-
 </html>
