@@ -1072,51 +1072,6 @@ html[data-theme="light"] .theme-toggle .theme-moon {
     50% { transform: translateY(-8px); }
 }
 
-.hero-role-card {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 4;
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    padding: 11px 16px;
-    border-radius: 15px;
-    background: var(--surface-solid);
-    border: 1px solid var(--border-strong);
-    box-shadow: var(--shadow-card);
-    white-space: nowrap;
-}
-
-.role-card-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 10px;
-    background: var(--surface-soft);
-    color: var(--accent-text);
-    flex-shrink: 0;
-}
-
-.role-card-text {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.3;
-}
-
-.role-card-text strong {
-    font-size: 0.84rem;
-    color: var(--text);
-}
-
-.role-card-text span {
-    font-size: 0.75rem;
-    color: var(--muted);
-}
-
 .scroll-indicator {
     position: relative;
     z-index: 2;
@@ -2787,19 +2742,6 @@ html[data-theme="light"] .tech-logo-mono {
     .float-chip-2 { top: 11%; right: 0; }
     .float-chip-3 { bottom: 27%; left: 0; }
     .float-chip-4 { bottom: 30%; right: 0; }
-
-    .hero-role-card {
-        padding: 9px 13px;
-        gap: 9px;
-    }
-
-    .role-card-text strong {
-        font-size: 0.79rem;
-    }
-
-    .role-card-text span {
-        font-size: 0.7rem;
-    }
 
     .filter-btn {
         padding: 9px 13px;
