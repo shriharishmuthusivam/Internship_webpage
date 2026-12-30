@@ -16,9 +16,12 @@
     ],
     "badge": "AI + Full Stack",
     "badge_class": "cat-ai",
-    "image": "proj-ai-mock.jpg",
-    "alt": "AI Mock Interview web platform project preview",
-    "short": "AI-powered mock interview platform that generates syllabus-based questions with LLM failover, evaluates responses, and delivers detailed PDF feedback reports.",
+    "image": "milestones/ai-mock-showcase.jpg",
+    "image_fit": "contain",
+    "image_ratio": "3 / 2",
+    "tagline": "Practice Smarter. Build a Better Tomorrow.",
+    "alt": "AI Mock Interview platform showcase — AI-powered mock interviews with feedback and performance tracking",
+    "short": "Individually built AI-powered mock interview platform for AI & ML students that generates syllabus-based 4-option MCQs with automatic LLM failover, scores instantly, and tracks interview history and performance with PDF reports.",
     "tech": [
       "React",
       "Node.js",
@@ -27,37 +30,38 @@
       "Groq / Gemini API"
     ],
     "features": [
-      "Syllabus & class-difficulty interviews powered by Groq with automatic Gemini failover",
-      "JWT-based Student, Interviewer & Admin portals with Excel student import",
-      "Automated PDF performance reports emailed via SMTP plus live sessions & proctoring"
+      "Student & Interviewer login (JWT role-based portals)",
+      "Syllabus-based MCQs for B.Sc. AI&ML & M.Sc. AI classes",
+      "History & performance tracking with PDF reports"
     ],
-    "contribution": "Designed and built the React frontend, Express REST API, MongoDB schemas, multi-role authentication, and Groq/Gemini AI integration with PDF reporting.",
+    "contribution": "Individually designed and built the React frontend, Express REST API, MongoDB schemas, JWT multi-role authentication, Groq/Gemini AI integration, scoring logic, and PDF reporting.",
     "repo": "https://github.com/shriharishmuthusivam/AI_Mock_Interview",
     "stack_details": [
       [
         "Frontend",
-        "React (Create React App), role-specific dashboards for Student, Interviewer & Admin, score rings, live interview room UI"
+        "React (Create React App), role-specific portals for Student, Interviewer & Admin, MCQ interview interface, score rings, interview history and PDF download UI"
       ],
       [
         "Backend",
-        "Node.js, Express REST API, JWT authentication & role middleware, Multer/XLSX student import, SMTP email delivery"
+        "Node.js, Express REST API, JWT authentication & role-based access, XLSX student import, PDF report generation, SMTP email delivery"
       ],
       [
         "Database",
         "MongoDB with Mongoose models for interviews, interviewers, live sessions, question sets, students, and syllabi"
       ],
       [
-        "AI & Reports",
-        "Groq LLM (llama-3.1-8b-instant default) with Gemini API fallback, structured evaluation, server-generated PDF reports"
+        "AI & Live Rooms",
+        "Groq and Gemini API integration with automatic failover for syllabus-based MCQ generation and instant scoring, plus Jitsi live video rooms"
       ]
     ],
     "full_features": [
-      "AI-generated interview questions tailored to syllabus topics and student class/difficulty level",
-      "Provider failover between Groq and Gemini for uninterrupted interview sessions",
-      "Dedicated role-based authentication flows for students, interviewers, and administrators (JWT)",
-      "Bulk student onboarding via Excel template upload in the Admin panel",
-      "Detailed post-interview scoring with visual score rings and downloadable/emailed PDF feedback reports",
-      "Interviewer live session management and client-side proctoring hooks"
+      "Student & Interviewer login with JWT authentication (interviewer accounts admin-created, plus Admin management)",
+      "Syllabus-based 4-option MCQs tailored to AI/ML classes (2nd/3rd B.Sc AI&ML and 1st/2nd M.Sc AI)",
+      "Instant automated scoring on interview completion with interview history and performance tracking",
+      "Detailed PDF performance reports with in-app download and direct SMTP email delivery",
+      "Groq + Gemini API integration with automatic provider failover for uninterrupted question generation",
+      "Interviewer dashboard with performance overview and bulk student onboarding via Excel (XLSX) import",
+      "Live one-on-one video interview sessions via Jitsi with interviewer-led scoring"
     ]
   },
   "pincode": {
@@ -590,13 +594,76 @@
     /* ------------------------------------------------------------------
        7. Accessible project details modal
        ------------------------------------------------------------------ */
+    var dialogLock = { activeClose: null };
+
+    function lockPageScroll() {
+        var scrollbarWidth = window.innerWidth - root.clientWidth;
+        body.classList.add('modal-open');
+        if (scrollbarWidth > 0) {
+            body.style.paddingRight = scrollbarWidth + 'px';
+        }
+    }
+
+    function unlockPageScroll() {
+        body.classList.remove('modal-open');
+        body.style.paddingRight = '';
+    }
+
+    function setBackgroundInert(value) {
+        var regions = document.querySelectorAll('header, main, footer, #back-to-top');
+        Array.prototype.forEach.call(regions, function (el) {
+            if (value) {
+                el.setAttribute('inert', '');
+            } else {
+                el.removeAttribute('inert');
+            }
+        });
+    }
+
+    function closeActiveDialogBeforeOpen() {
+        if (dialogLock.activeClose) {
+            var activeCloseFn = dialogLock.activeClose;
+            dialogLock.activeClose = null;
+            activeCloseFn();
+        }
+    }
+
+    function getDialogFocusables(dialog) {
+        return Array.prototype.slice.call(
+            dialog.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+        ).filter(function (el) { return !el.hidden && el.getClientRects().length > 0; });
+    }
+
+    function trapTabFocus(e, dialog) {
+        var focusables = getDialogFocusables(dialog);
+        if (!focusables.length) {
+            e.preventDefault();
+            return;
+        }
+        var first = focusables[0];
+        var last = focusables[focusables.length - 1];
+        var active = document.activeElement;
+
+        if (e.shiftKey) {
+            if (active === first || !dialog.contains(active)) {
+                e.preventDefault();
+                last.focus();
+            }
+        } else if (active === last || !dialog.contains(active)) {
+            e.preventDefault();
+            first.focus();
+        }
+    }
+
     function initModal() {
         var modal = document.getElementById('project-modal');
         var dialog = modal ? modal.querySelector('.modal-dialog') : null;
         var closeBtn = document.getElementById('modal-close');
         var titleEl = document.getElementById('modal-title');
+        var taglineEl = document.getElementById('modal-tagline');
         var kickerEl = document.getElementById('modal-kicker');
         var imgEl = document.getElementById('modal-image');
+        var mediaWrap = imgEl ? imgEl.parentNode : null;
         var tagsEl = document.getElementById('modal-tags');
         var overviewEl = document.getElementById('modal-overview');
         var stackEl = document.getElementById('modal-stack');
@@ -622,12 +689,26 @@
             var data = PROJECT_DETAILS[key];
             if (!data) return;
 
+            closeActiveDialogBeforeOpen();
             lastFocused = trigger || document.activeElement;
             if (kickerEl) kickerEl.textContent = data.badge + ' Project';
             if (titleEl) titleEl.textContent = data.title;
+            if (taglineEl) {
+                if (data.tagline) {
+                    taglineEl.textContent = data.tagline;
+                    taglineEl.hidden = false;
+                } else {
+                    taglineEl.textContent = '';
+                    taglineEl.hidden = true;
+                }
+            }
             if (imgEl) {
                 imgEl.src = 'assets/images/' + data.image;
                 imgEl.alt = data.alt;
+                imgEl.style.objectFit = data.image_fit || '';
+            }
+            if (mediaWrap) {
+                mediaWrap.style.aspectRatio = data.image_ratio || '';
             }
             if (overviewEl) overviewEl.textContent = data.short;
 
@@ -691,12 +772,9 @@
 
             modal.hidden = false;
             isOpen = true;
-
-            var scrollbarWidth = window.innerWidth - root.clientWidth;
-            body.classList.add('modal-open');
-            if (scrollbarWidth > 0) {
-                body.style.paddingRight = scrollbarWidth + 'px';
-            }
+            dialogLock.activeClose = close;
+            setBackgroundInert(true);
+            lockPageScroll();
 
             if (scrollRegion) scrollRegion.scrollTop = 0;
             if (closeBtn) closeBtn.focus({ preventScroll: true });
@@ -706,8 +784,9 @@
             if (!isOpen) return;
             isOpen = false;
             modal.hidden = true;
-            body.classList.remove('modal-open');
-            body.style.paddingRight = '';
+            unlockPageScroll();
+            setBackgroundInert(false);
+            if (dialogLock.activeClose === close) dialogLock.activeClose = null;
             if (lastFocused && typeof lastFocused.focus === 'function' && document.contains(lastFocused)) {
                 lastFocused.focus({ preventScroll: true });
             }
@@ -754,6 +833,419 @@
                     e.preventDefault();
                     first.focus();
                 }
+            }
+        });
+    }
+
+    /* ------------------------------------------------------------------
+       7b. Shared photo & certificate lightbox
+       ------------------------------------------------------------------ */
+    function initLightbox() {
+        var modal = document.getElementById('gallery-lightbox');
+        var dialog = modal ? modal.querySelector('.lightbox-dialog') : null;
+        var stageEl = document.getElementById('lb-stage');
+        var imgEl = document.getElementById('lb-image');
+        var titleEl = document.getElementById('lb-title');
+        var captionEl = document.getElementById('lb-caption');
+        var counterEl = document.getElementById('lb-counter');
+        var prevWrap = document.getElementById('lb-prev-wrap');
+        var nextWrap = document.getElementById('lb-next-wrap');
+        var prevBtn = document.getElementById('lb-prev');
+        var nextBtn = document.getElementById('lb-next');
+        var closeBtn = document.getElementById('lb-close');
+        var openOriginalEl = document.getElementById('lb-open-original');
+
+        if (!modal || !dialog || !imgEl) return;
+
+        var BASE = 'assets/images/milestones/';
+        var GROUP_SLIDES = {
+            graduation: [
+                {
+                    src: BASE + 'graduation-collage.jpg',
+                    title: 'B.Sc. Graduation Collage',
+                    caption: 'B.Sc. Computer Science graduation collage — 8 March 2026, Bharathidasan University (St. Joseph\'s College, Tiruchirappalli).'
+                },
+                {
+                    src: BASE + 'graduation-photo-1.jpg',
+                    title: 'Graduation Ceremony Photo (1 of 2)',
+                    caption: 'Graduation ceremony celebration on 8 March 2026 — photograph 1 of 2 from the B.Sc. graduation collection.'
+                },
+                {
+                    src: BASE + 'graduation-photo-2.jpg',
+                    title: 'Graduation Ceremony Photo (2 of 2)',
+                    caption: 'Graduation ceremony celebration on 8 March 2026 — photograph 2 of 2 from the B.Sc. graduation collection.'
+                }
+            ],
+            ittc: [
+                {
+                    src: BASE + 'ittc-certificate.jpg',
+                    title: 'ITTC Internship Certificate',
+                    caption: 'Certificate of completion — AI-Based Mock Interviewer internship at Incubation and Technology Transfer Centre (ITTC), Bharathidasan University, 14 May – 12 June 2026.'
+                }
+            ],
+            secretary: [
+                {
+                    src: BASE + 'secretary-inauguration.jpg',
+                    title: 'Department Secretary Recognition',
+                    caption: 'Department Secretary recognition during the Secretary Batch inauguration with Vice Principal Rev. Dr. S. Arul, Department of Artificial Intelligence, St. Joseph\'s College (Autonomous), 14 July 2026.'
+                }
+            ],
+            vot: [
+                {
+                    src: BASE + 'vote-of-thanks.jpg',
+                    title: 'Vote of Thanks — Department Inauguration',
+                    caption: 'Delivering the Vote of Thanks at the Department of Artificial Intelligence inauguration ceremony, St. Joseph\'s College (Autonomous), Tiruchirappalli, 14 July 2026.'
+                }
+            ],
+            aion: [
+                {
+                    src: BASE + 'aion-collage.jpg',
+                    title: 'AION 2K26 — VISION X Collage',
+                    caption: 'VISION X at AION 2K26 State-Level Technical Symposium collage — 13 February 2026, Department of Artificial Intelligence, St. Joseph\'s College (Autonomous).'
+                },
+                {
+                    src: BASE + 'aion-certificate.jpg',
+                    title: 'AION 2K26 — Certificate of Appreciation',
+                    caption: 'Certificate of Appreciation — Event In-Charge, VISION X at AION 2K26 State-Level Technical Symposium, 13 February 2026, Department of Artificial Intelligence, St. Joseph\'s College (Autonomous).'
+                },
+                {
+                    src: BASE + 'aion-photo-1.jpg',
+                    title: 'AION 2K26 Event Photo (1 of 3)',
+                    caption: 'VISION X at AION 2K26 State-Level Technical Symposium — event photo 1 of 3 (13 February 2026).'
+                },
+                {
+                    src: BASE + 'aion-photo-2.jpg',
+                    title: 'AION 2K26 Event Photo (2 of 3)',
+                    caption: 'VISION X at AION 2K26 State-Level Technical Symposium — event photo 2 of 3 (13 February 2026).'
+                },
+                {
+                    src: BASE + 'aion-photo-3.jpg',
+                    title: 'AION 2K26 Event Photo (3 of 3)',
+                    caption: 'VISION X at AION 2K26 State-Level Technical Symposium — event photo 3 of 3 (13 February 2026).'
+                }
+            ],
+            certificates: [
+                {
+                    src: BASE + 'ittc-certificate.jpg',
+                    title: 'ITTC Internship Certificate',
+                    caption: 'ITTC Internship Certificate — AI-Based Mock Interviewer, 14 May – 12 June 2026, Bharathidasan University.'
+                },
+                {
+                    src: BASE + 'aion-certificate.jpg',
+                    title: 'AION 2K26 Certificate of Appreciation',
+                    caption: 'AION 2K26 VISION X — Event In-Charge Certificate of Appreciation, 13 February 2026.'
+                },
+                {
+                    src: BASE + 'graduation-collage.jpg',
+                    title: 'B.Sc. Graduation Collage',
+                    caption: 'B.Sc. Computer Science graduation collage — 8 March 2026, Bharathidasan University.'
+                },
+                {
+                    src: BASE + 'aion-collage.jpg',
+                    title: 'AION 2K26 — VISION X Collage',
+                    caption: 'AION 2K26 (VISION X) event collage — 13 February 2026, Department of Artificial Intelligence.'
+                },
+                {
+                    src: BASE + 'secretary-inauguration.jpg',
+                    title: 'Secretary Batch Recognition',
+                    caption: 'Department Secretary recognition — Secretary Batch inauguration, 14 July 2026.'
+                },
+                {
+                    src: BASE + 'vote-of-thanks.jpg',
+                    title: 'Vote of Thanks — Inauguration',
+                    caption: 'Vote of Thanks at the Department of Artificial Intelligence inauguration, 14 July 2026.'
+                }
+            ]
+        };
+
+        var isOpen = false;
+        var slides = [];
+        var currentIndex = 0;
+        var lastFocused = null;
+
+        function collectDomGroup(groupName) {
+            var list = [];
+            var seen = {};
+            var triggers = document.querySelectorAll('.js-lightbox');
+            Array.prototype.forEach.call(triggers, function (btn) {
+                if ((btn.getAttribute('data-lb-group') || '') !== groupName) return;
+                var src = btn.getAttribute('data-full');
+                if (!src || seen[src]) return;
+                seen[src] = true;
+                var innerImg = btn.querySelector('img');
+                var cap = btn.getAttribute('data-caption') || (innerImg ? innerImg.alt : '') || src;
+                list.push({ src: src, title: cap.split(' — ')[0] || 'Preview', caption: cap });
+            });
+            return list;
+        }
+
+        function getGroupSlides(groupName) {
+            if (Object.prototype.hasOwnProperty.call(GROUP_SLIDES, groupName)) {
+                return GROUP_SLIDES[groupName].slice();
+            }
+            return collectDomGroup(groupName);
+        }
+
+        function preloadNeighbors() {
+            if (slides.length < 2) return;
+            var prevSrc = slides[(currentIndex - 1 + slides.length) % slides.length].src;
+            var nextSrc = slides[(currentIndex + 1) % slides.length].src;
+            var a = new Image();
+            var b = new Image();
+            a.src = prevSrc;
+            b.src = nextSrc;
+        }
+
+        function renderSlide() {
+            if (!slides.length) return;
+            var s = slides[currentIndex];
+            var multiple = slides.length > 1;
+
+            imgEl.src = s.src;
+            imgEl.alt = s.caption || s.title;
+            if (titleEl) titleEl.textContent = s.title || 'Preview';
+            if (captionEl) captionEl.textContent = s.caption || '';
+            if (openOriginalEl) {
+                openOriginalEl.setAttribute('href', s.src);
+                openOriginalEl.setAttribute('aria-label', 'Open original image in a new tab: ' + (s.title || 'image'));
+            }
+
+            if (prevWrap) prevWrap.hidden = !multiple;
+            if (nextWrap) nextWrap.hidden = !multiple;
+            if (prevBtn) prevBtn.disabled = !multiple;
+            if (nextBtn) nextBtn.disabled = !multiple;
+            if (stageEl) stageEl.classList.toggle('is-single', !multiple);
+
+            if (counterEl) {
+                counterEl.textContent = multiple ? ('Image ' + (currentIndex + 1) + ' of ' + slides.length) : '';
+                counterEl.hidden = !multiple;
+            }
+
+            preloadNeighbors();
+        }
+
+        function open(trigger) {
+            var groupName = trigger.getAttribute('data-lb-group') || '';
+            var targetSrc = trigger.getAttribute('data-full');
+            var resolved = getGroupSlides(groupName);
+            if (!resolved.length && targetSrc) {
+                resolved = [{
+                    src: targetSrc,
+                    title: trigger.getAttribute('data-caption') || 'Preview',
+                    caption: trigger.getAttribute('data-caption') || ''
+                }];
+            }
+            if (!resolved.length) return;
+
+            closeActiveDialogBeforeOpen();
+            slides = resolved;
+            currentIndex = 0;
+            for (var i = 0; i < slides.length; i++) {
+                if (slides[i].src === targetSrc) {
+                    currentIndex = i;
+                    break;
+                }
+            }
+
+            lastFocused = trigger;
+            renderSlide();
+
+            modal.hidden = false;
+            isOpen = true;
+            dialogLock.activeClose = close;
+            setBackgroundInert(true);
+            lockPageScroll();
+            if (closeBtn) closeBtn.focus({ preventScroll: true });
+        }
+
+        function close() {
+            if (!isOpen) return;
+            isOpen = false;
+            modal.hidden = true;
+            unlockPageScroll();
+            setBackgroundInert(false);
+            if (dialogLock.activeClose === close) dialogLock.activeClose = null;
+            if (lastFocused && typeof lastFocused.focus === 'function' && document.contains(lastFocused)) {
+                lastFocused.focus({ preventScroll: true });
+            }
+            lastFocused = null;
+            slides = [];
+        }
+
+        function step(delta) {
+            if (!isOpen || slides.length < 2) return;
+            currentIndex = (currentIndex + delta + slides.length) % slides.length;
+            renderSlide();
+        }
+
+        document.querySelectorAll('.js-lightbox').forEach(function (btn) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                open(btn);
+            });
+        });
+
+        if (closeBtn) closeBtn.addEventListener('click', function () { close(); });
+        if (prevBtn) prevBtn.addEventListener('click', function () { step(-1); });
+        if (nextBtn) nextBtn.addEventListener('click', function () { step(1); });
+
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) close();
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (!isOpen) return;
+
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                close();
+                return;
+            }
+            if (e.key === 'ArrowRight') {
+                if (slides.length > 1) {
+                    e.preventDefault();
+                    step(1);
+                }
+                return;
+            }
+            if (e.key === 'ArrowLeft') {
+                if (slides.length > 1) {
+                    e.preventDefault();
+                    step(-1);
+                }
+                return;
+            }
+            if (e.key === 'Tab') {
+                trapTabFocus(e, dialog);
+            }
+        });
+    }
+
+    function initAchievementDetails() {
+        var modal = document.getElementById('detail-modal');
+        var dialog = modal ? modal.querySelector('.detail-dialog') : null;
+        var closeBtn = document.getElementById('detail-close');
+        var closeFooterBtn = document.getElementById('detail-close-footer');
+        var kickerEl = document.getElementById('detail-kicker');
+        var iconEl = document.getElementById('detail-icon');
+        var tagEl = document.getElementById('detail-tag');
+        var titleEl = document.getElementById('detail-title');
+        var metaEl = document.getElementById('detail-meta');
+        var descEl = document.getElementById('detail-desc');
+        var mediaWrap = document.getElementById('detail-media');
+        var imgEl = document.getElementById('detail-image');
+        var linkEl = document.getElementById('detail-link');
+        var scrollRegion = document.getElementById('detail-scroll-region');
+
+        if (!modal || !dialog || !titleEl) return;
+
+        var isOpen = false;
+        var lastFocused = null;
+
+        function open(btn) {
+            var card = btn.closest('.ach-card, .milestone-card');
+            if (!card) return;
+
+            var heading = card.querySelector('.milestone-title, h4, h3');
+            var tagNode = card.querySelector('.ach-tag');
+            var iconNode = card.querySelector('.ach-icon');
+            var dateNode = card.querySelector('.date-pill');
+            var metaNode = card.querySelector('.ach-meta') || card.querySelector('.milestone-org');
+            var descNode = card.querySelector('.ach-desc') || card.querySelector('.milestone-desc');
+            var fullBtn = card.querySelector('.evidence-chip.js-lightbox, .milestone-media.js-lightbox');
+            var title = heading ? heading.textContent.trim() : 'Achievement';
+            var tagText = tagNode ? tagNode.textContent.trim() : '';
+            var metaParts = [];
+
+            if (dateNode) metaParts.push(dateNode.textContent.trim());
+            if (metaNode) metaParts.push(metaNode.textContent.trim());
+
+            closeActiveDialogBeforeOpen();
+            lastFocused = btn;
+
+            if (kickerEl) kickerEl.textContent = tagText ? (tagText + ' Details') : 'Achievement Details';
+            if (iconEl) {
+                iconEl.innerHTML = iconNode ? iconNode.innerHTML : '';
+                iconEl.hidden = !iconNode;
+            }
+            if (tagEl) {
+                tagEl.textContent = tagText;
+                tagEl.hidden = !tagText;
+            }
+            titleEl.textContent = title;
+            if (metaEl) metaEl.textContent = metaParts.join(' · ');
+            if (descEl) descEl.textContent = descNode ? descNode.textContent.trim() : '';
+
+            if (mediaWrap && imgEl) {
+                if (fullBtn && fullBtn.getAttribute('data-full')) {
+                    imgEl.src = fullBtn.getAttribute('data-full');
+                    imgEl.alt = title;
+                    mediaWrap.hidden = false;
+                } else {
+                    mediaWrap.hidden = true;
+                    imgEl.removeAttribute('src');
+                }
+            }
+
+            if (linkEl) {
+                var linkHref = btn.getAttribute('data-ach-link');
+                if (linkHref) {
+                    linkEl.setAttribute('href', linkHref);
+                    linkEl.textContent = btn.getAttribute('data-ach-link-label') || 'View Related Section';
+                    linkEl.hidden = false;
+                } else {
+                    linkEl.hidden = true;
+                    linkEl.removeAttribute('href');
+                }
+            }
+
+            modal.hidden = false;
+            isOpen = true;
+            dialogLock.activeClose = close;
+            setBackgroundInert(true);
+            lockPageScroll();
+            if (scrollRegion) scrollRegion.scrollTop = 0;
+            if (closeBtn) closeBtn.focus({ preventScroll: true });
+        }
+
+        function close(restoreFocus) {
+            if (!isOpen) return;
+            if (restoreFocus === undefined) restoreFocus = true;
+            isOpen = false;
+            modal.hidden = true;
+            unlockPageScroll();
+            setBackgroundInert(false);
+            if (dialogLock.activeClose === close) dialogLock.activeClose = null;
+            if (restoreFocus && lastFocused && typeof lastFocused.focus === 'function' && document.contains(lastFocused)) {
+                lastFocused.focus({ preventScroll: true });
+            }
+            lastFocused = null;
+        }
+
+        document.querySelectorAll('.js-achievement-details').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                open(btn);
+            });
+        });
+
+        if (closeBtn) closeBtn.addEventListener('click', function () { close(); });
+        if (closeFooterBtn) closeFooterBtn.addEventListener('click', function () { close(); });
+        if (linkEl) linkEl.addEventListener('click', function () { close(false); });
+
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) close();
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (!isOpen) return;
+
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                close();
+                return;
+            }
+            if (e.key === 'Tab') {
+                trapTabFocus(e, dialog);
             }
         });
     }
@@ -942,6 +1434,8 @@
         initReveal();
         initProjectFilters(scrollFx ? scrollFx.update : null);
         initModal();
+        initLightbox();
+        initAchievementDetails();
         initHeroCanvas();
     }
 
