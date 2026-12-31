@@ -284,12 +284,11 @@
         if (!el) return;
 
         var roles = [
-            'AI Developer',
-            'Full Stack Developer',
-            'Machine Learning Enthusiast',
-            'Software Developer'
+            'an AI Developer',
+            'a Full Stack Developer',
+            'a Machine Learning Enthusiast',
+            'a Software Developer'
         ];
-
         var roleIndex = 0;
         var charIndex = roles[0].length;
         var deleting = true;
