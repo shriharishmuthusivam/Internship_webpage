@@ -2,6 +2,8 @@
   "hosting": {
     "target": "portfolio",
     "public": "public",
+    "cleanUrls": true,
+    "trailingSlash": false,
     "ignore": [
       "firebase.json",
       "**/.*",
@@ -37,3 +39,4 @@
     ]
   }
 }
+
