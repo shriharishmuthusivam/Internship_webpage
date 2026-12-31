@@ -174,6 +174,52 @@
         'home', 'about', 'experience', 'projects',
         'skills', 'education', 'milestones', 'contact'
     ];
+    var SECTION_PATHS = {
+        home: '/',
+        about: '/about',
+        experience: '/experience',
+        projects: '/projects',
+        skills: '/skills',
+        education: '/education',
+        milestones: '/milestones',
+        contact: '/contact'
+    };
+    var SECTION_ALIASES = { achievements: 'milestones' };
+
+    function normalizePath(pathname) {
+        var p = (pathname || '/').toLowerCase();
+        if (!p) p = '/';
+        if (p.length > 1 && p.charAt(p.length - 1) === '/') p = p.slice(0, -1);
+        return p;
+    }
+
+    function sectionFromPath(pathname) {
+        var p = normalizePath(pathname);
+        if (p === '/' || p === '/index.html') return 'home';
+        var id = p.charAt(0) === '/' ? p.slice(1) : p;
+        if (SECTION_ALIASES[id]) id = SECTION_ALIASES[id];
+        return SECTION_IDS.indexOf(id) !== -1 ? id : null;
+    }
+
+    function sectionFromHash(hash) {
+        if (!hash || hash === '#') return null;
+        var id = String(hash).replace(/^#/, '');
+        if (!id || id === 'main-content') return null;
+        if (SECTION_ALIASES[id]) id = SECTION_ALIASES[id];
+        return SECTION_IDS.indexOf(id) !== -1 ? id : null;
+    }
+
+    function getSectionFromLocation() {
+        var byPath = sectionFromPath(window.location.pathname);
+        if (byPath && byPath !== 'home') return byPath;
+        var byHash = sectionFromHash(window.location.hash);
+        if (byHash) return byHash;
+        return byPath || 'home';
+    }
+
+    function pathForSection(id) {
+        return SECTION_PATHS[id] || '/';
+    }
 
     function onMotionChange(matches) {
         reducedMotion = matches;
@@ -388,7 +434,7 @@
             }
         });
 
-        return { close: closeNav };
+        return { close: closeNav, isOpen: isOpen };
     }
 
     /* ------------------------------------------------------------------
@@ -448,7 +494,9 @@
             if (activeId !== currentActive) {
                 currentActive = activeId;
                 navLinks.forEach(function (link) {
-                    var match = link.getAttribute('href') === '#' + activeId;
+                    var linkSection = sectionFromPath(new URL(link.getAttribute('href'), window.location.origin).pathname)
+                        || sectionFromHash(link.getAttribute('href'));
+                    var match = linkSection === activeId;
                     link.classList.toggle('active', match);
                     if (match) link.setAttribute('aria-current', 'page');
                     else link.removeAttribute('aria-current');
@@ -465,11 +513,13 @@
 
         window.addEventListener('scroll', requestUpdate, { passive: true });
         window.addEventListener('resize', requestUpdate, { passive: true });
-        window.addEventListener('hashchange', requestUpdate);
+        window.addEventListener('popstate', requestUpdate);
 
         if (backToTop) {
             backToTop.addEventListener('click', function () {
                 window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+                try { window.history.pushState({ section: 'home' }, '', pathForSection('home')); } catch (e) { /* ignore */ }
+                requestUpdate();
             });
         }
 
@@ -1426,17 +1476,95 @@
         }
     }
 
+    function initSectionRouting(nav, scrollFx) {
+        function scrollToSection(id, behavior, updateHashFallback) {
+            if (id === 'home') {
+                window.scrollTo({ top: 0, behavior: behavior || (reducedMotion ? 'auto' : 'smooth') });
+                return true;
+            }
+            var target = document.getElementById(id);
+            if (!target) return false;
+            var header = document.getElementById('site-header');
+            var offset = header ? header.offsetHeight + 12 : 92;
+            var top = Math.max(0, target.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0) - offset);
+            window.scrollTo({ top: top, behavior: behavior || (reducedMotion ? 'auto' : 'smooth') });
+            return true;
+        }
+
+        function setSectionUrl(id, mode) {
+            var path = pathForSection(id);
+            var state = { section: id };
+            try {
+                if (mode === 'replace') window.history.replaceState(state, '', path);
+                else window.history.pushState(state, '', path);
+            } catch (e) { /* ignore */ }
+        }
+
+        function navigateToSection(id, mode, behavior) {
+            if (SECTION_IDS.indexOf(id) === -1) return false;
+            scrollToSection(id, behavior);
+            setSectionUrl(id, mode || 'push');
+            if (scrollFx && scrollFx.update) scrollFx.update();
+            return true;
+        }
+
+        document.addEventListener('click', function (e) {
+            if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            var link = e.target.closest ? e.target.closest('a[href]') : null;
+            if (!link) return;
+            if (link.hasAttribute('download') || link.target === '_blank') return;
+            var href = link.getAttribute('href') || '';
+            if (!href || href.charAt(0) === '#' && href === '#main-content') return;
+            if (href.indexOf('mailto:') === 0 || href.indexOf('tel:') === 0 || href.indexOf('https://wa.me/') === 0) return;
+
+            var url;
+            try { url = new URL(link.href, window.location.origin); } catch (err) { return; }
+            if (url.origin !== window.location.origin) return;
+
+            var id = sectionFromPath(url.pathname);
+            var hashId = sectionFromHash(url.hash);
+            if (url.hash === '#main-content') return;
+            if (!id && hashId) id = hashId;
+            if (!id && normalizePath(url.pathname) !== normalizePath(window.location.pathname)) return;
+            if (!id) return;
+
+            e.preventDefault();
+            if (nav && nav.close) nav.close(false);
+            navigateToSection(id, 'push', reducedMotion ? 'auto' : 'smooth');
+        });
+
+        window.addEventListener('popstate', function () {
+            var id = getSectionFromLocation();
+            scrollToSection(id, reducedMotion ? 'auto' : 'auto');
+            if (scrollFx && scrollFx.update) scrollFx.update();
+        });
+
+        var initialHashId = sectionFromHash(window.location.hash);
+        var initialId = getSectionFromLocation();
+        if (initialHashId || (initialId && initialId !== 'home')) {
+            try { window.history.scrollRestoration = 'manual'; } catch (e) { /* ignore */ }
+            setSectionUrl(initialId, 'replace');
+            window.setTimeout(function () {
+                scrollToSection(initialId, 'auto');
+                if (scrollFx && scrollFx.update) scrollFx.update();
+            }, 0);
+        } else if (normalizePath(window.location.pathname) === '/' && window.location.hash === '#home') {
+            setSectionUrl('home', 'replace');
+        }
+    }
+
     function init() {
         initTheme();
         initTypewriter();
         var scrollFx = initScrollEffects();
-        initNavigation();
+        var nav = initNavigation();
         initReveal();
         initProjectFilters(scrollFx ? scrollFx.update : null);
         initModal();
         initLightbox();
         initAchievementDetails();
         initHeroCanvas();
+        initSectionRouting(nav, scrollFx);
     }
 
     if (document.readyState === 'loading') {
