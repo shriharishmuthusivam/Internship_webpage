@@ -3791,13 +3791,14 @@ html[data-theme="light"] .tech-logo-mono {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
-    align-items: start;
+    align-items: stretch;
 }
 
 .ms-card {
     display: flex;
     flex-direction: column;
     overflow: hidden;
+    height: 100%;
 }
 
 .ms-media {
