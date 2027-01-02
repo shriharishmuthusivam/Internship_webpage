@@ -659,7 +659,7 @@
     }
 
     function setBackgroundInert(value) {
-        var regions = document.querySelectorAll('header, main, footer, #back-to-top');
+        var regions = document.querySelectorAll('header, main, footer, #back-to-top, .social-rail');
         Array.prototype.forEach.call(regions, function (el) {
             if (value) {
                 el.setAttribute('inert', '');
